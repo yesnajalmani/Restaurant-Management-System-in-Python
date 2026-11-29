@@ -1,0 +1,1112 @@
+{
+    "fast_food": [
+        {
+            "s.no": 1,
+            "item_id": 9342,
+            "item_name": "pasta",
+            "item_half_price": 50,
+            "item_full_price": 100,
+            "category": "fast_food",
+            "add_time": "20-11-2026 12:21:01 PM"
+        },
+        {
+            "s.no": 2,
+            "item_id": 57367,
+            "item_name": "poha",
+            "item_half_price": 30,
+            "item_full_price": 50,
+            "category": "fast_food",
+            "add_time": "20-11-2026 12:22:42 PM"
+        },
+        {
+            "s.no": 3,
+            "item_id": 47057,
+            "item_name": "samosa",
+            "item_half_price": 20,
+            "item_full_price": 40,
+            "category": "fast_food",
+            "add_time": "21-11-2026 10:14:33 AM"
+        },
+        {
+            "s.no": 4,
+            "item_id": 6592,
+            "item_name": "kachori",
+            "item_half_price": 30,
+            "item_full_price": 50,
+            "category": "fast_food",
+            "add_time": "21-11-2026 10:15:00 AM"
+        },
+        {
+            "s.no": 5,
+            "item_id": 10936,
+            "item_name": "dokhla",
+            "item_half_price": 50,
+            "item_full_price": 80,
+            "category": "fast_food",
+            "add_time": "21-11-2026 10:15:26 AM"
+        },
+        {
+            "s.no": 6,
+            "item_id": 9375,
+            "item_name": "masaladosa",
+            "item_half_price": 60,
+            "item_full_price": 100,
+            "category": "fast_food",
+            "add_time": "21-11-2026 10:16:59 AM"
+        },
+        {
+            "s.no": 7,
+            "item_id": 24373,
+            "item_name": "paneerdosa",
+            "item_half_price": 80,
+            "item_full_price": 150,
+            "category": "fast_food",
+            "add_time": "21-11-2026 10:17:16 AM"
+        },
+        {
+            "s.no": 8,
+            "item_id": 21061,
+            "item_name": "masalapoha",
+            "item_half_price": 40,
+            "item_full_price": 60,
+            "category": "fast_food",
+            "add_time": "21-11-2026 11:00:00 AM"
+        },
+        {
+            "s.no": 9,
+            "item_id": 2302,
+            "item_name": "besanchilla",
+            "item_half_price": 50,
+            "item_full_price": 90,
+            "category": "fast_food",
+            "add_time": "21-11-2026 11:01:00 AM"
+        },
+        {
+            "s.no": 10,
+            "item_id": 1003,
+            "item_name": "moongdalchilla",
+            "item_half_price": 60,
+            "item_full_price": 100,
+            "category": "fast_food",
+            "add_time": "21-11-2026 11:02:00 AM"
+        },
+        {
+            "s.no": 11,
+            "item_id": 24506,
+            "item_name": "cheesedosa",
+            "item_half_price": 80,
+            "item_full_price": 140,
+            "category": "fast_food",
+            "add_time": "21-11-2026 11:05:00 AM"
+        },
+        {
+            "s.no": 12,
+            "item_id": 43007,
+            "item_name": "ravaidli",
+            "item_half_price": 50,
+            "item_full_price": 90,
+            "category": "fast_food",
+            "add_time": "21-11-2026 11:06:00 AM"
+        },
+        {
+            "s.no": 13,
+            "item_id": 21034,
+            "item_name": "masalauttapam",
+            "item_half_price": 70,
+            "item_full_price": 120,
+            "category": "fast_food",
+            "add_time": "21-11-2026 11:07:00 AM"
+        },
+        {
+            "s.no": 14,
+            "item_id": 24030,
+            "item_name": "veg_sandwich",
+            "item_half_price": 50,
+            "item_full_price": 90,
+            "category": "fast_food",
+            "add_time": "21-11-2026 11:09:00 AM"
+        },
+        {
+            "s.no": 15,
+            "item_id": 62320,
+            "item_name": "manchurian",
+            "item_half_price": 90,
+            "item_full_price": 150,
+            "category": "fast_food",
+            "add_time": "21-11-2026 10:28:54 AM"
+        },
+        {
+            "s.no": 16,
+            "item_id": 12153,
+            "item_name": "momos",
+            "item_half_price": 80,
+            "item_full_price": 150,
+            "category": "fast_food",
+            "add_time": "21-11-2026 10:32:11 AM"
+        },
+        {
+            "s.no": 17,
+            "item_id": 82641,
+            "item_name": "veg_burger",
+            "item_half_price": 50,
+            "item_full_price": 90,
+            "category": "fast_food",
+            "add_time": "21-11-2026 12:00:00 PM"
+        },
+        {
+            "s.no": 18,
+            "item_id": 39175,
+            "item_name": "frenchfries",
+            "item_half_price": 60,
+            "item_full_price": 100,
+            "category": "fast_food",
+            "add_time": "21-11-2026 12:01:00 PM"
+        },
+        {
+            "s.no": 19,
+            "item_id": 75428,
+            "item_name": "veg_pizza",
+            "item_half_price": 100,
+            "item_full_price": 180,
+            "category": "fast_food",
+            "add_time": "21-11-2026 12:02:00 PM"
+        },
+        {
+            "s.no": 20,
+            "item_id": 61893,
+            "item_name": "chowmein",
+            "item_half_price": 50,
+            "item_full_price": 90,
+            "category": "fast_food",
+            "add_time": "21-11-2026 12:03:00 PM"
+        },
+        {
+            "s.no": 21,
+            "item_id": 64195,
+            "item_name": "maggie",
+            "item_half_price": 60,
+            "item_full_price": 100,
+            "category": "fast_food",
+            "add_time": "21-11-2026 1:52:45 AM"
+        },
+        {
+            "s.no": 22,
+            "item_id": 50878,
+            "item_name": "dosa",
+            "item_half_price": 80,
+            "item_full_price": 150,
+            "category": "fast_food",
+            "add_time": "23-11-2026 12:04:55 PM"
+        }
+    ],
+    "non_veg_dishes": [
+        {
+            "s.no": 1,
+            "item_id": 12841,
+            "item_name": "biryani",
+            "item_half_price": 60,
+            "item_full_price": 120,
+            "category": "non_veg_dishes",
+            "add_time": "20-11-2026 10:42:30 AM"
+        },
+        {
+            "s.no": 2,
+            "item_id": 40496,
+            "item_name": "nahari",
+            "item_half_price": 70,
+            "item_full_price": 140,
+            "category": "non_veg_dishes",
+            "add_time": "20-11-2026 11:41:26 AM"
+        },
+        {
+            "s.no": 3,
+            "item_id": 12778,
+            "item_name": "chickencurry",
+            "item_half_price": 60,
+            "item_full_price": 120,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:17:51 AM"
+        },
+        {
+            "s.no": 4,
+            "item_id": 27013,
+            "item_name": "chickenchilly",
+            "item_half_price": 80,
+            "item_full_price": 150,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:18:14 AM"
+        },
+        {
+            "s.no": 5,
+            "item_id": 30742,
+            "item_name": "butterchicken",
+            "item_half_price": 70,
+            "item_full_price": 130,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:18:32 AM"
+        },
+        {
+            "s.no": 6,
+            "item_id": 51276,
+            "item_name": "muttonkorma",
+            "item_half_price": 150,
+            "item_full_price": 300,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:18:57 AM"
+        },
+        {
+            "s.no": 7,
+            "item_id": 12668,
+            "item_name": "fishcurry",
+            "item_half_price": 100,
+            "item_full_price": 180,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:21:25 AM"
+        },
+        {
+            "s.no": 8,
+            "item_id": 61552,
+            "item_name": "chickenchangezi",
+            "item_half_price": 150,
+            "item_full_price": 300,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:22:52 AM"
+        },
+        {
+            "s.no": 9,
+            "item_id": 10956,
+            "item_name": "keemakaleji",
+            "item_half_price": 70,
+            "item_full_price": 140,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:51:20 AM"
+        },
+        {
+            "s.no": 10,
+            "item_id": 1657,
+            "item_name": "chickenbhuna",
+            "item_half_price": 80,
+            "item_full_price": 160,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:52:20 AM"
+        },
+        {
+            "s.no": 11,
+            "item_id": 1986,
+            "item_name": "muttonbhuna",
+            "item_half_price": 120,
+            "item_full_price": 240,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:53:20 AM"
+        },
+        {
+            "s.no": 12,
+            "item_id": 3459,
+            "item_name": "chickenmasala",
+            "item_half_price": 80,
+            "item_full_price": 150,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:54:20 AM"
+        },
+        {
+            "s.no": 13,
+            "item_id": 1980,
+            "item_name": "muttonmasala",
+            "item_half_price": 130,
+            "item_full_price": 250,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:55:20 AM"
+        },
+        {
+            "s.no": 14,
+            "item_id": 5671,
+            "item_name": "chickenhandi",
+            "item_half_price": 100,
+            "item_full_price": 200,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:56:20 AM"
+        },
+        {
+            "s.no": 15,
+            "item_id": 10962,
+            "item_name": "muttonhandi",
+            "item_half_price": 140,
+            "item_full_price": 280,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:57:20 AM"
+        },
+        {
+            "s.no": 16,
+            "item_id": 67963,
+            "item_name": "chickenkadai",
+            "item_half_price": 100,
+            "item_full_price": 200,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:58:20 AM"
+        },
+        {
+            "s.no": 17,
+            "item_id": 1094,
+            "item_name": "eggbhurji",
+            "item_half_price": 50,
+            "item_full_price": 100,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 10:59:20 AM"
+        },
+        {
+            "s.no": 18,
+            "item_id": 1965,
+            "item_name": "chickenfry",
+            "item_half_price": 100,
+            "item_full_price": 200,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 11:00:20 AM"
+        },
+        {
+            "s.no": 19,
+            "item_id": 10966,
+            "item_name": "fishmasala",
+            "item_half_price": 110,
+            "item_full_price": 220,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 11:01:20 AM"
+        },
+        {
+            "s.no": 20,
+            "item_id": 10686,
+            "item_name": "fishfry",
+            "item_half_price": 110,
+            "item_full_price": 220,
+            "category": "non_veg_dishes",
+            "add_time": "21-11-2026 11:20:20 AM"
+        }
+    ],
+    "veg_dishes": [
+        {
+            "s.no": 1,
+            "item_id": 8925,
+            "item_name": "cholebature",
+            "item_half_price": 50,
+            "item_full_price": 100,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 10:14:03 AM"
+        },
+        {
+            "s.no": 2,
+            "item_id": 63663,
+            "item_name": "matarpaneer",
+            "item_half_price": 70,
+            "item_full_price": 120,
+            "category": "veg_dishes",
+            "add_time": "20-11-2026 10:45:50 AM"
+        },
+        {
+            "s.no": 3,
+            "item_id": 36619,
+            "item_name": "paneer",
+            "item_half_price": 70,
+            "item_full_price": 130,
+            "category": "veg_dishes",
+            "add_time": "20-11-2026 10:48:36 AM"
+        },
+        {
+            "s.no": 4,
+            "item_id": 29157,
+            "item_name": "sahipanner",
+            "item_half_price": 100,
+            "item_full_price": 180,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 10:23:32 AM"
+        },
+        {
+            "s.no": 5,
+            "item_id": 7929,
+            "item_name": "kadaipaneer",
+            "item_half_price": 110,
+            "item_full_price": 180,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 10:28:38 AM"
+        },
+        {
+            "s.no": 6,
+            "item_id": 28910,
+            "item_name": "malaikofta",
+            "item_half_price": 130,
+            "item_full_price": 200,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 10:29:11 AM"
+        },
+        {
+            "s.no": 7,
+            "item_id": 3986,
+            "item_name": "dalmakhni",
+            "item_half_price": 80,
+            "item_full_price": 150,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 10:29:54 AM"
+        },
+        {
+            "s.no": 8,
+            "item_id": 54601,
+            "item_name": "steamedrice",
+            "item_half_price": 80,
+            "item_full_price": 140,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 10:32:38 AM"
+        },
+        {
+            "s.no": 9,
+            "item_id": 1267,
+            "item_name": "paneerlababdar",
+            "item_half_price": 100,
+            "item_full_price": 200,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 11:02:20 AM"
+        },
+        {
+            "s.no": 10,
+            "item_id": 13268,
+            "item_name": "paneerbhurji",
+            "item_half_price": 90,
+            "item_full_price": 180,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 11:03:20 AM"
+        },
+        {
+            "s.no": 11,
+            "item_id": 10923,
+            "item_name": "mushroommasala",
+            "item_half_price": 100,
+            "item_full_price": 200,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 11:04:20 AM"
+        },
+        {
+            "s.no": 12,
+            "item_id": 11310,
+            "item_name": "navratankorma",
+            "item_half_price": 100,
+            "item_full_price": 190,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 11:05:20 AM"
+        },
+        {
+            "s.no": 13,
+            "item_id": 2332,
+            "item_name": "vegjaipuri",
+            "item_half_price": 90,
+            "item_full_price": 170,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 11:06:20 AM"
+        },
+        {
+            "s.no": 14,
+            "item_id": 45672,
+            "item_name": "dumaloopunjabi",
+            "item_half_price": 80,
+            "item_full_price": 150,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 11:07:20 AM"
+        },
+        {
+            "s.no": 15,
+            "item_id": 65437,
+            "item_name": "kashmiridum aloo",
+            "item_half_price": 100,
+            "item_full_price": 180,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 11:08:20 AM"
+        },
+        {
+            "s.no": 16,
+            "item_id": 1281,
+            "item_name": "mushroomdoopyaza",
+            "item_half_price": 110,
+            "item_full_price": 210,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 11:09:20 AM"
+        },
+        {
+            "s.no": 17,
+            "item_id": 10975,
+            "item_name": "vegkofta",
+            "item_half_price": 90,
+            "item_full_price": 170,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 11:10:20 AM"
+        },
+        {
+            "s.no": 18,
+            "item_id": 19320,
+            "item_name": "paneerpasanda",
+            "item_half_price": 120,
+            "item_full_price": 230,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 11:11:20 AM"
+        },
+        {
+            "s.no": 19,
+            "item_id": 9861,
+            "item_name": "paneertikkamasala",
+            "item_half_price": 130,
+            "item_full_price": 250,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 11:22:20 AM"
+        },
+        {
+            "s.no": 20,
+            "item_id": 21009,
+            "item_name": "aloo_puri",
+            "item_half_price": 60,
+            "item_full_price": 100,
+            "category": "veg_dishes",
+            "add_time": "21-11-2026 11:08:00 AM"
+        }
+    ],
+    "roti_paratha": [
+        {
+            "s.no": 1,
+            "item_id": 7577,
+            "item_name": "aaloparatha",
+            "item_half_price": 80,
+            "item_full_price": 150,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 10:16:45 AM"
+        },
+        {
+            "s.no": 2,
+            "item_id": 21004,
+            "item_name": "onionparatha",
+            "item_half_price": 50,
+            "item_full_price": 90,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:03:00 AM"
+        },
+        {
+            "s.no": 3,
+            "item_id": 45675,
+            "item_name": "paneerparatha",
+            "item_half_price": 70,
+            "item_full_price": 120,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:04:00 AM"
+        },
+        {
+            "s.no": 4,
+            "item_id": 40072,
+            "item_name": "naan",
+            "item_half_price": 15,
+            "item_full_price": 30,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 10:21:57 AM"
+        },
+        {
+            "s.no": 5,
+            "item_id": 18440,
+            "item_name": "tavaroti",
+            "item_half_price": 15,
+            "item_full_price": 30,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 10:22:10 AM"
+        },
+        {
+            "s.no": 6,
+            "item_id": 33912,
+            "item_name": "tandooriroti",
+            "item_half_price": 15,
+            "item_full_price": 30,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 10:33:55 AM"
+        },
+        {
+            "s.no": 7,
+            "item_id": 98641,
+            "item_name": "tandoorinaan",
+            "item_half_price": 25,
+            "item_full_price": 40,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:30:00 AM"
+        },
+        {
+            "s.no": 8,
+            "item_id": 3079,
+            "item_name": "butternaan",
+            "item_half_price": 30,
+            "item_full_price": 50,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:31:00 AM"
+        },
+        {
+            "s.no": 10,
+            "item_id": 9844,
+            "item_name": "butterroti",
+            "item_half_price": 20,
+            "item_full_price": 35,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:33:00 AM"
+        },
+        {
+            "s.no": 11,
+            "item_id": 4876,
+            "item_name": "missiroti",
+            "item_half_price": 25,
+            "item_full_price": 40,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:34:00 AM"
+        },
+        {
+            "s.no": 12,
+            "item_id": 2876,
+            "item_name": "rumaliroti",
+            "item_half_price": 20,
+            "item_full_price": 35,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:35:00 AM"
+        },
+        {
+            "s.no": 13,
+            "item_id": 3007,
+            "item_name": "lachhaparatha",
+            "item_half_price": 40,
+            "item_full_price": 70,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:36:00 AM"
+        },
+        {
+            "s.no": 14,
+            "item_id": 98007,
+            "item_name": "plainparatha",
+            "item_half_price": 30,
+            "item_full_price": 50,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:37:00 AM"
+        },
+        {
+            "s.no": 15,
+            "item_id": 3699,
+            "item_name": "gobhiparatha",
+            "item_half_price": 50,
+            "item_full_price": 90,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:38:00 AM"
+        },
+        {
+            "s.no": 16,
+            "item_id": 30010,
+            "item_name": "mooliparatha",
+            "item_half_price": 50,
+            "item_full_price": 90,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:39:00 AM"
+        },
+        {
+            "s.no": 17,
+            "item_id": 30011,
+            "item_name": "paneerstuffedparatha",
+            "item_half_price": 70,
+            "item_full_price": 120,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:40:00 AM"
+        },
+        {
+            "s.no": 18,
+            "item_id": 92830,
+            "item_name": "chapati",
+            "item_half_price": 10,
+            "item_full_price": 20,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:41:00 AM"
+        },
+        {
+            "s.no": 19,
+            "item_id": 3153,
+            "item_name": "phulka",
+            "item_half_price": 10,
+            "item_full_price": 20,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:42:00 AM"
+        },
+        {
+            "s.no": 20,
+            "item_id": 2434,
+            "item_name": "kulcha",
+            "item_half_price": 25,
+            "item_full_price": 45,
+            "category": "roti_paratha",
+            "add_time": "21-11-2026 11:43:00 AM"
+        }
+    ],
+    "Deserts": [
+        {
+            "s.no": 1,
+            "item_id": 35485,
+            "item_name": "kajukalti",
+            "item_half_price": 600,
+            "item_full_price": 1200,
+            "category": "Deserts",
+            "add_time": "20-11-2026 11:31:37 AM"
+        },
+        {
+            "s.no": 2,
+            "item_id": 23900,
+            "item_name": "gulabjamun",
+            "item_half_price": 60,
+            "item_full_price": 120,
+            "category": "Deserts",
+            "add_time": "20-11-2026 11:40:47 AM"
+        },
+        {
+            "s.no": 3,
+            "item_id": 21732,
+            "item_name": "rasmalai",
+            "item_half_price": 100,
+            "item_full_price": 200,
+            "category": "Deserts",
+            "add_time": "20-11-2026 11:58:14 AM"
+        },
+        {
+            "s.no": 4,
+            "item_id": 59764,
+            "item_name": "shahitukda",
+            "item_half_price": 70,
+            "item_full_price": 130,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:23:20 AM"
+        },
+        {
+            "s.no": 5,
+            "item_id": 23098,
+            "item_name": "gajarhalwa",
+            "item_half_price": 60,
+            "item_full_price": 120,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:24:20 AM"
+        },
+        {
+            "s.no": 6,
+            "item_id": 10980,
+            "item_name": "moongdalhalwa",
+            "item_half_price": 70,
+            "item_full_price": 140,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:25:20 AM"
+        },
+        {
+            "s.no": 7,
+            "item_id": 35401,
+            "item_name": "jalebi",
+            "item_half_price": 40,
+            "item_full_price": 80,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:26:20 AM"
+        },
+        {
+            "s.no": 8,
+            "item_id": 78560,
+            "item_name": "rabri",
+            "item_half_price": 60,
+            "item_full_price": 120,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:27:20 AM"
+        },
+        {
+            "s.no": 9,
+            "item_id": 34802,
+            "item_name": "shrikhand",
+            "item_half_price": 50,
+            "item_full_price": 100,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:28:20 AM"
+        },
+        {
+            "s.no": 10,
+            "item_id": 43928,
+            "item_name": "vanila_icecream",
+            "item_half_price": 60,
+            "item_full_price": 120,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:29:20 AM"
+        },
+        {
+            "s.no": 11,
+            "item_id": 21983,
+            "item_name": "butterscoch_icecream",
+            "item_half_price": 50,
+            "item_full_price": 100,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:30:20 AM"
+        },
+        {
+            "s.no": 12,
+            "item_id": 87263,
+            "item_name": "kulfi",
+            "item_half_price": 40,
+            "item_full_price": 80,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:31:20 AM"
+        },
+        {
+            "s.no": 13,
+            "item_id": 83721,
+            "item_name": "falooda",
+            "item_half_price": 70,
+            "item_full_price": 130,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:32:20 AM"
+        },
+        {
+            "s.no": 14,
+            "item_id": 49268,
+            "item_name": "chocolatebrownie",
+            "item_half_price": 80,
+            "item_full_price": 150,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:33:20 AM"
+        },
+        {
+            "s.no": 15,
+            "item_id": 71539,
+            "item_name": "cheesecake",
+            "item_half_price": 100,
+            "item_full_price": 180,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:34:20 AM"
+        },
+        {
+            "s.no": 16,
+            "item_id": 26384,
+            "item_name": "chocolatelava",
+            "item_half_price": 80,
+            "item_full_price": 150,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:35:20 AM"
+        },
+        {
+            "s.no": 17,
+            "item_id": 94852,
+            "item_name": "fruitcustard",
+            "item_half_price": 50,
+            "item_full_price": 90,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:36:20 AM"
+        },
+        {
+            "s.no": 18,
+            "item_id": 38176,
+            "item_name": "applepie",
+            "item_half_price": 90,
+            "item_full_price": 160,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:37:20 AM"
+        },
+        {
+            "s.no": 19,
+            "item_id": 62493,
+            "item_name": "chocolatemousse",
+            "item_half_price": 70,
+            "item_full_price": 140,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:38:20 AM"
+        },
+        {
+            "s.no": 20,
+            "item_id": 57914,
+            "item_name": "dryfruiticecream",
+            "item_half_price": 80,
+            "item_full_price": 150,
+            "category": "Deserts",
+            "add_time": "21-11-2026 11:39:20 AM"
+        }
+    ],
+    "Drinks": [
+        {
+            "s.no": 1,
+            "item_id": 82647,
+            "item_name": "sprite",
+            "item_half_price": 50,
+            "item_full_price": 100,
+            "category": "Drinks",
+            "add_time": "20-11-2026 11:37:54 AM"
+        },
+        {
+            "s.no": 2,
+            "item_id": 31582,
+            "item_name": "coldcoffee",
+            "item_half_price": 80,
+            "item_full_price": 150,
+            "category": "Drinks",
+            "add_time": "20-11-2026 11:57:43 AM"
+        },
+        {
+            "s.no": 3,
+            "item_id": 76419,
+            "item_name": "tea",
+            "item_half_price": 20,
+            "item_full_price": 40,
+            "category": "Drinks",
+            "add_time": "21-11-2026 10:05:46 AM"
+        },
+        {
+            "s.no": 4,
+            "item_id": 59273,
+            "item_name": "mangojuice",
+            "item_half_price": 50,
+            "item_full_price": 100,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:40:20 AM"
+        },
+        {
+            "s.no": 5,
+            "item_id": 14386,
+            "item_name": "orangejuice",
+            "item_half_price": 50,
+            "item_full_price": 100,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:41:20 AM"
+        },
+        {
+            "s.no": 6,
+            "item_id": 90731,
+            "item_name": "pineapplejuice",
+            "item_half_price": 50,
+            "item_full_price": 100,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:42:20 AM"
+        },
+        {
+            "s.no": 7,
+            "item_id": 45829,
+            "item_name": "watermelonjuice",
+            "item_half_price": 40,
+            "item_full_price": 80,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:43:20 AM"
+        },
+        {
+            "s.no": 8,
+            "item_id": 67135,
+            "item_name": "mosambijuice",
+            "item_half_price": 50,
+            "item_full_price": 90,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:44:20 AM"
+        },
+        {
+            "s.no": 9,
+            "item_id": 28461,
+            "item_name": "applejuice",
+            "item_half_price": 60,
+            "item_full_price": 120,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:45:20 AM"
+        },
+        {
+            "s.no": 10,
+            "item_id": 83952,
+            "item_name": "pomegranatejuice",
+            "item_half_price": 60,
+            "item_full_price": 120,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:46:20 AM"
+        },
+        {
+            "s.no": 11,
+            "item_id": 52618,
+            "item_name": "lemonade",
+            "item_half_price": 30,
+            "item_full_price": 60,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:47:20 AM"
+        },
+        {
+            "s.no": 12,
+            "item_id": 19473,
+            "item_name": "buttermilk",
+            "item_half_price": 20,
+            "item_full_price": 40,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:48:20 AM"
+        },
+        {
+            "s.no": 13,
+            "item_id": 75386,
+            "item_name": "lassi",
+            "item_half_price": 40,
+            "item_full_price": 80,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:49:20 AM"
+        },
+        {
+            "s.no": 14,
+            "item_id": 36825,
+            "item_name": "mangoshake",
+            "item_half_price": 70,
+            "item_full_price": 130,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:50:20 AM"
+        },
+        {
+            "s.no": 15,
+            "item_id": 91547,
+            "item_name": "strawberryshake",
+            "item_half_price": 70,
+            "item_full_price": 130,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:51:20 AM"
+        },
+        {
+            "s.no": 16,
+            "item_id": 48216,
+            "item_name": "chocolateshake",
+            "item_half_price": 80,
+            "item_full_price": 150,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:52:20 AM"
+        },
+        {
+            "s.no": 17,
+            "item_id": 62794,
+            "item_name": "badammilk",
+            "item_half_price": 50,
+            "item_full_price": 100,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:53:20 AM"
+        },
+        {
+            "s.no": 18,
+            "item_id": 35168,
+            "item_name": "jaljeera",
+            "item_half_price": 25,
+            "item_full_price": 50,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:54:20 AM"
+        },
+        {
+            "s.no": 19,
+            "item_id": 89623,
+            "item_name": "rose milk",
+            "item_half_price": 40,
+            "item_full_price": 80,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:55:20 AM"
+        },
+        {
+            "s.no": 20,
+            "item_id": 21475,
+            "item_name": "coldchocolate",
+            "item_half_price": 70,
+            "item_full_price": 130,
+            "category": "Drinks",
+            "add_time": "21-11-2026 11:56:20 AM"
+        },
+        {
+            "s.no": 21,
+            "item_id": 2544,
+            "item_name": "masalatea",
+            "item_half_price": 30,
+            "item_full_price": 50,
+            "category": "Drinks",
+            "add_time": "21-11-2026 12:52:16 AM"
+        }
+    ]
+}

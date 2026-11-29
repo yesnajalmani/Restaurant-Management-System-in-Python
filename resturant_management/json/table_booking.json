@@ -1,0 +1,132 @@
+{
+    "2_seater": [
+        {
+            "s.no": 1,
+            "booking_id": 413,
+            "table_number": 1,
+            "table_category": "2_seater",
+            "members": 2,
+            "booking_date": "28-11-2026",
+            "booking_time": "01:00 PM",
+            "booking_status": "confirmed",
+            "add_time": "27-11-2026 10:03:17 PM"
+        },
+        {
+            "s.no": 2,
+            "booking_id": 27213,
+            "table_number": 1,
+            "table_category": "2_seater",
+            "members": 2,
+            "booking_date": "28-11-2026",
+            "booking_time": "07:00 PM",
+            "booking_status": "confirmed",
+            "add_time": "28-11-2026 06:22:01 PM"
+        }
+    ],
+    "4_seater": [
+        {
+            "s.no": 1,
+            "booking_id": 53523,
+            "table_number": 1,
+            "table_category": "4_seater",
+            "members": 4,
+            "booking_date": "1-12-2026",
+            "booking_time": "12:00 PM",
+            "booking_status": "confirmed",
+            "add_time": "27-11-2026 09:14:18 PM"
+        },
+        {
+            "s.no": 2,
+            "booking_id": 13700,
+            "table_number": 1,
+            "table_category": "4_seater",
+            "members": 3,
+            "booking_date": "1-12-2026",
+            "booking_time": "01:00 PM",
+            "booking_status": "confirmed",
+            "add_time": "27-11-2026 09:14:44 PM"
+        },
+        {
+            "s.no": 3,
+            "booking_id": 38785,
+            "table_number": 2,
+            "table_category": "4_seater",
+            "members": 3,
+            "booking_date": "1-12-2026",
+            "booking_time": "01:00 PM",
+            "booking_status": "confirmed",
+            "add_time": "27-11-2026 09:17:30 PM"
+        },
+        {
+            "s.no": 4,
+            "booking_id": 38662,
+            "table_number": 1,
+            "table_category": "4_seater",
+            "members": 4,
+            "booking_date": "28-11-2026",
+            "booking_time": "12:00 PM",
+            "booking_status": "confirmed",
+            "add_time": "27-11-2026 09:29:12 PM"
+        },
+        {
+            "s.no": 5,
+            "booking_id": 25797,
+            "table_number": 1,
+            "table_category": "4_seater",
+            "members": 3,
+            "booking_date": "12-12-2026",
+            "booking_time": "12:00 PM",
+            "booking_status": "confirmed",
+            "add_time": "27-11-2026 09:59:15 PM"
+        },
+        {
+            "s.no": 6,
+            "booking_id": 59394,
+            "table_number": 1,
+            "table_category": "4_seater",
+            "members": 4,
+            "booking_date": "27-11-2026",
+            "booking_time": "11:00 PM",
+            "booking_status": "confirmed",
+            "add_time": "27-11-2026 10:19:17 PM"
+        },
+        {
+            "s.no": 7,
+            "booking_id": 24279,
+            "table_number": 1,
+            "table_category": "4_seater",
+            "members": 4,
+            "booking_date": "29-11-2026",
+            "booking_time": "09:00 PM",
+            "booking_status": "confirmed",
+            "add_time": "29-11-2026 09:15:10 PM"
+        }
+    ],
+    "6_seater": [
+        {
+            "s.no": 1,
+            "booking_id": 28832,
+            "table_number": 1,
+            "table_category": "6_seater",
+            "members": 6,
+            "booking_date": "12-12-2026",
+            "booking_time": "03:00 PM",
+            "booking_status": "confirmed",
+            "add_time": "27-11-2026 10:11:07 PM"
+        }
+    ],
+    "large_table": [
+        {
+            "s.no": 1,
+            "booking_id": 60774,
+            "table_number": 1,
+            "table_category": "large_table",
+            "members": 10,
+            "booking_date": "28-11-2026",
+            "booking_time": "12:00 PM",
+            "booking_status": "confirmed",
+            "add_time": "27-11-2026 10:12:27 PM"
+        }
+    ],
+    "waiting_list": []
+}

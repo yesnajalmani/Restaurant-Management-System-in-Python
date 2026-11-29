@@ -1,0 +1,12 @@
+[
+    {
+        "name": "yesna",
+        "uuid": 16351,
+        "age": "19",
+        "contact_number": "1234567890",
+        "email": "yesna@gmail.com",
+        "password": "123456",
+        "role": "admin",
+        "signup_time": "19-11-2026 05:33:39 PM"
+    }
+]

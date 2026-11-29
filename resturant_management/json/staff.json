@@ -1,0 +1,50 @@
+[
+    {
+        "SR.NO": 1,
+        "name": "afreen",
+        "uuid": 1580,
+        "age": "19",
+        "contact_number": "9876543210",
+        "email": "afreen@gmail.com",
+        "password": "123456789",
+        "experience": "3years",
+        "role": "staff member",
+        "signup_time": "19-11-2026 05:14:54 PM"
+    },
+    {
+        "SR.NO": 2,
+        "uuid": 13071,
+        "name": "bhuri",
+        "age": "19",
+        "contact_number": "1234567890",
+        "email": "bhuri@gmail.com",
+        "password": "123456",
+        "experience": "4 years",
+        "role": "staff member",
+        "signup_time": "23-11-2026 10:02:17 AM"
+    },
+    {
+        "SR.NO": 3,
+        "uuid": 855,
+        "name": "ibra",
+        "age": "19",
+        "contact_number": "1234567890",
+        "email": "ibra@gmail.com",
+        "password": "123456",
+        "experience": "2 years",
+        "role": "staff member",
+        "signup_time": "24-11-2026 11:13:14 AM"
+    },
+    {
+        "SR.NO": 4,
+        "uuid": 33146,
+        "name": "nisha",
+        "age": "19",
+        "contact_number": "1234567890",
+        "email": "nisha@gmail.com",
+        "password": "12345678",
+        "experience": "5 years",
+        "role": "staff member",
+        "signup_time": "27-11-2026 11:47:11 AM"
+    }
+]

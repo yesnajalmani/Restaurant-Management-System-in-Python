@@ -1,0 +1,321 @@
+[
+    {
+        "sr_no": 1,
+        "bill_id": "BILL32698",
+        "order_id": 4595,
+        "staff_email": "afreen@gmail.com",
+        "customer_name": "yesna",
+        "table_number": 1,
+        "order_items": [
+            {
+                "item_id": 64195,
+                "item_name": "maggie",
+                "food_size": "Full",
+                "price": 100,
+                "quantity": 3,
+                "item_total": 300
+            }
+        ],
+        "subtotal": 300.0,
+        "gst": 15.0,
+        "discount": 95.0,
+        "total_amount": 220.0,
+        "payment_mode": "cash",
+        "payment_status": "unpaid",
+        "bill_time": "27-11-2026 11:37:40 AM"
+    },
+    {
+        "sr_no": 1,
+        "bill_id": "BILL14297",
+        "order_id": 48185,
+        "staff_email": "yesna@gmail.com",
+        "customer_name": "yesna",
+        "table_number": 1,
+        "order_items": [
+            {
+                "item_id": 64195,
+                "item_name": "maggie",
+                "food_size": "Full",
+                "price": 100,
+                "quantity": 2,
+                "item_total": 200
+            },
+            {
+                "item_id": 61893,
+                "item_name": "chowmein",
+                "food_size": "Full",
+                "price": 90,
+                "quantity": 1,
+                "item_total": 90
+            }
+        ],
+        "subtotal": 290.0,
+        "gst": 14.5,
+        "discount": 100.0,
+        "total_amount": 204.5,
+        "payment_mode": "cash",
+        "payment_status": "unpaid",
+        "bill_time": "27-11-2026 09:25:17 PM"
+    },
+    {
+        "sr_no": 1,
+        "bill_id": "BILL12256",
+        "order_id": 24412,
+        "staff_email": "yesna@gmail.com",
+        "customer_name": "bhuri",
+        "table_number": 1,
+        "order_items": [
+            {
+                "item_id": 12841,
+                "item_name": "biryani",
+                "food_size": "Full",
+                "price": 120,
+                "quantity": 2,
+                "item_total": 240
+            },
+            {
+                "item_id": 40496,
+                "item_name": "nahari",
+                "food_size": "Full",
+                "price": 140,
+                "quantity": 1,
+                "item_total": 140
+            }
+        ],
+        "subtotal": 380.0,
+        "gst": 19.0,
+        "discount": 50.0,
+        "total_amount": 349.0,
+        "payment_mode": "upi",
+        "payment_status": "unpaid",
+        "bill_time": "27-11-2026 10:59:17 PM"
+    },
+    {
+        "sr_no": 2,
+        "bill_id": "BILL24598",
+        "order_id": 17390,
+        "staff_email": "yesna@gmail.com",
+        "customer_name": "nisha",
+        "table_number": 1,
+        "order_items": [
+            {
+                "item_id": 64195,
+                "item_name": "maggie",
+                "food_size": "Full",
+                "price": 100,
+                "quantity": 2,
+                "item_total": 200
+            },
+            {
+                "item_id": 12153,
+                "item_name": "momos",
+                "food_size": "Full",
+                "price": 150,
+                "quantity": 1,
+                "item_total": 150
+            },
+            {
+                "item_id": 61893,
+                "item_name": "chowmein",
+                "food_size": "Half",
+                "price": 50,
+                "quantity": 2,
+                "item_total": 100
+            },
+            {
+                "item_id": 62320,
+                "item_name": "manchurian",
+                "food_size": "Full",
+                "price": 150,
+                "quantity": 3,
+                "item_total": 450
+            }
+        ],
+        "subtotal": 900.0,
+        "gst": 45.0,
+        "discount": 100.0,
+        "total_amount": 845.0,
+        "payment_mode": "card",
+        "payment_status": "unpaid",
+        "bill_time": "27-11-2026 10:59:41 PM"
+    },
+    {
+        "sr_no": 3,
+        "bill_id": "BILL2480",
+        "order_id": 56193,
+        "staff_email": "yesna@gmail.com",
+        "customer_name": "yesna",
+        "table_number": 1,
+        "order_items": [
+            {
+                "item_id": 75428,
+                "item_name": "veg_pizza",
+                "food_size": "Full",
+                "price": 180,
+                "quantity": 4,
+                "item_total": 720
+            },
+            {
+                "item_id": 82641,
+                "item_name": "veg_burger",
+                "food_size": "Full",
+                "price": 90,
+                "quantity": 2,
+                "item_total": 180
+            },
+            {
+                "item_id": 39175,
+                "item_name": "frenchfries",
+                "food_size": "Full",
+                "price": 100,
+                "quantity": 4,
+                "item_total": 400
+            }
+        ],
+        "subtotal": 1300.0,
+        "gst": 65.0,
+        "discount": 70.0,
+        "total_amount": 1295.0,
+        "payment_mode": "cash",
+        "payment_status": "unpaid",
+        "bill_time": "27-11-2026 11:00:05 PM"
+    },
+    {
+        "sr_no": 1,
+        "bill_id": "BILL20950",
+        "order_id": 18338,
+        "staff_email": "afreen@gmail.com",
+        "customer_name": "hamza jalmani",
+        "table_number": 1,
+        "order_items": [
+            {
+                "item_id": 40496,
+                "item_name": "nahari",
+                "food_size": "Full",
+                "price": 140,
+                "quantity": 1,
+                "item_total": 140
+            },
+            {
+                "item_id": 40072,
+                "item_name": "naan",
+                "food_size": "Half",
+                "price": 15,
+                "quantity": 2,
+                "item_total": 30
+            },
+            {
+                "item_id": 36825,
+                "item_name": "mangoshake",
+                "food_size": "Full",
+                "price": 130,
+                "quantity": 1,
+                "item_total": 130
+            },
+            {
+                "item_id": 82647,
+                "item_name": "sprite",
+                "food_size": "Half",
+                "price": 50,
+                "quantity": 1,
+                "item_total": 50
+            }
+        ],
+        "subtotal": 350.0,
+        "gst": 17.5,
+        "discount": 50.0,
+        "total_amount": 317.5,
+        "payment_mode": "cash",
+        "payment_status": "unpaid",
+        "bill_time": "28-11-2026 06:28:40 PM"
+    },
+    {
+        "sr_no": 1,
+        "bill_id": "BILL20936",
+        "order_id": 45063,
+        "staff_email": "afreen@gmail.com",
+        "customer_name": "ibra jalmani",
+        "table_number": 1,
+        "order_items": [
+            {
+                "item_id": 82641,
+                "item_name": "veg_burger",
+                "food_size": "Full",
+                "price": 90,
+                "quantity": 2,
+                "item_total": 180
+            },
+            {
+                "item_id": 35485,
+                "item_name": "kajukalti",
+                "food_size": "Full",
+                "price": 1200,
+                "quantity": 1,
+                "item_total": 1200
+            },
+            {
+                "item_id": 12841,
+                "item_name": "biryani",
+                "food_size": "Full",
+                "price": 120,
+                "quantity": 2,
+                "item_total": 240
+            },
+            {
+                "item_id": 3079,
+                "item_name": "butternaan",
+                "food_size": "Full",
+                "price": 50,
+                "quantity": 2,
+                "item_total": 100
+            },
+            {
+                "item_id": 40496,
+                "item_name": "nahari",
+                "food_size": "Full",
+                "price": 140,
+                "quantity": 1,
+                "item_total": 140
+            },
+            {
+                "item_id": 10966,
+                "item_name": "fishmasala",
+                "food_size": "Full",
+                "price": 220,
+                "quantity": 2,
+                "item_total": 440
+            },
+            {
+                "item_id": 48216,
+                "item_name": "chocolateshake",
+                "food_size": "Full",
+                "price": 150,
+                "quantity": 4,
+                "item_total": 600
+            },
+            {
+                "item_id": 21732,
+                "item_name": "rasmalai",
+                "food_size": "Full",
+                "price": 200,
+                "quantity": 1,
+                "item_total": 200
+            },
+            {
+                "item_id": 31582,
+                "item_name": "coldcoffee",
+                "food_size": "Full",
+                "price": 150,
+                "quantity": 4,
+                "item_total": 600
+            }
+        ],
+        "subtotal": 3700.0,
+        "gst": 185.0,
+        "discount": 700.0,
+        "total_amount": 3185.0,
+        "payment_mode": "card",
+        "payment_status": "unpaid",
+        "bill_time": "29-11-2026 09:25:49 PM"
+    }
+]
