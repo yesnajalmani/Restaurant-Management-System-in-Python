@@ -7,7 +7,6 @@ path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_manageme
 path1 = os.path.join(path)
 
 menu_path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\menu.json"
-table_path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\table_booking.json"
 
 
 class Update_order:
@@ -27,12 +26,11 @@ class Update_order:
 
                 print("=================UPDATE MENU================")
                 print("1 : customer name")
-                print("2 : table number")
-                print("3 : order status")
-                print("4 : food item name")
-                print("5 : quantity")
-                print("6 : remove food item")
-                print("7 : exit")
+                print("2 : order status")
+                print("3 : food item name")
+                print("4 : quantity")
+                print("5 : remove food item")
+                print("6 : exit")
 
                 ch = input("enter choice : ")
 
@@ -42,11 +40,11 @@ class Update_order:
 
                 choice = int(ch)
 
-                if choice == 7:
+                if choice == 6:
                     print("---exit--")
                     break
 
-                if choice not in [1, 2, 3, 4, 5, 6]:
+                if choice not in [1, 2, 3, 4, 5]:
                     print("invalid choice")
                     continue
 
@@ -67,9 +65,6 @@ class Update_order:
                 if not found:
                     print("order id verification failed!")
                     continue
-
-                # Customer Name
-
                 if choice == 1:
 
                     name1 = input("enter current customer name : ").strip()
@@ -87,66 +82,9 @@ class Update_order:
 
                     else:
                         print("customer name not found")
-
-                # Table Number
+                
 
                 elif choice == 2:
-
-                    try:
-
-                        table1 = int(input("enter current table number : "))
-                        table2 = int(input("enter new table number : "))
-
-                        if i["table_number"] == table1:
-
-                            if table2 <= 0:
-                                print("invalid table number")
-                                continue
-
-                            # Check table booking
-
-                            today = datetime.date.today().strftime("%d-%m-%Y")
-
-                            with open(table_path, "r") as file:
-                                table_data = json.load(file)
-
-                            table_found = False
-
-                            for category in table_data:
-
-                                for t in table_data[category]:
-
-                                    if (
-                                        t["table_number"] == table2
-                                        and t["booking_date"] == today
-                                        and t["booking_status"] == "confirmed"
-                                    ):
-                                        table_found = True
-                                        break
-
-                                if table_found:
-                                    break
-
-                            if table_found:
-
-                                i["table_number"] = table2
-                                print("save table number successfully")
-
-                            else:
-                                print("No confirmed booking found for this table today!")
-
-                        else:
-                            print("table number not found")
-
-                    except ValueError:
-                        print("invalid table number")
-
-                    except Exception as e:
-                        print("Something went wrong:", e)
-
-                # Order Status
-
-                elif choice == 3:
 
                     print("1 : Pending")
                     print("2 : Preparing")
@@ -169,9 +107,7 @@ class Update_order:
 
                     print("save order status successfully")
 
-                # Food Item Name
-
-                elif choice == 4:
+                elif choice == 3:
 
                     item1 = input("enter current food item name : ").strip()
                     item2 = input("enter new food item name : ").strip()
@@ -224,20 +160,15 @@ class Update_order:
 
                     if item_found:
 
-                        i["total_amount"] = sum(
-                            item["item_total"]
-                            for item in i["order_items"]
-                        )
+                        i["total_amount"] = sum(item["item_total"]
+                            for item in i["order_items"])
 
                         print("save food item successfully")
                         print("new total amount:", i["total_amount"])
 
                     else:
                         print("food item not found")
-
-                # Quantity
-
-                elif choice == 5:
+                elif choice == 4:
 
                     item_name = input("enter food item name : ").strip()
 
@@ -262,10 +193,8 @@ class Update_order:
 
                                     j["item_total"] = j["price"] * quantity2
 
-                                    i["total_amount"] = sum(
-                                        item["item_total"]
-                                        for item in i["order_items"]
-                                    )
+                                    i["total_amount"] = sum(item["item_total"]
+                                        for item in i["order_items"])
 
                                     print("save quantity successfully")
                                     print("new total amount:", i["total_amount"])
@@ -282,9 +211,7 @@ class Update_order:
                     if not item_found:
                         print("food item not found")
 
-                # Remove Food Item
-
-                elif choice == 6:
+                elif choice == 5:
 
                     if len(i["order_items"]) <= 1:
                         print("Order must contain at least one food item!")
@@ -300,10 +227,8 @@ class Update_order:
 
                             i["order_items"].remove(j)
 
-                            i["total_amount"] = sum(
-                                item["item_total"]
-                                for item in i["order_items"]
-                            )
+                            i["total_amount"] = sum(item["item_total"]
+                                for item in i["order_items"])
 
                             print("food item removed successfully")
                             print("new total amount:", i["total_amount"])
@@ -314,9 +239,7 @@ class Update_order:
                     if not item_found:
                         print("food item not found")
 
-                # Save Updated Data
-
-                if choice in [1, 2, 3, 4, 5, 6]:
+                if choice in [1, 2, 3, 4, 5 ]:
 
                     with open(path1, "w") as file:
                         json.dump(data, file, indent=4)

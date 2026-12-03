@@ -7,7 +7,6 @@ from resturant_management.menu_card.show_menu import Show_menu
 path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\orders.json"
 path1 = path
 menu_path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\menu.json"
-table_path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\table_booking.json"
 
 class Add_order:
     def add_order(self, email):
@@ -21,8 +20,6 @@ class Add_order:
                         data = []
                     with open(menu_path, "r") as file:
                         menu_data = json.load(file)
-                    with open(table_path, "r") as file:
-                        table_data = json.load(file)
                 except Exception as e:
                     print("Something went wrong:", e)
                     return
@@ -34,52 +31,11 @@ class Add_order:
                         break
                     else:
                         print("Invalid customer name")
-                while True:
-                    booking_id = input("Enter Booking ID: ").strip()
-
-                    if not booking_id.isdigit():
-                        print("Invalid Booking ID!")
-                        continue
-
-                    today = datetime.date.today().strftime("%d-%m-%Y")
-
-                    booking_found = None
-
-                    for category in ["2_seater", "4_seater", "6_seater", "large_table"]:
-
-                        for i in table_data.get(category, []):
-
-                            if (str(i.get("booking_id", "")) == booking_id
-                                and i.get("booking_status", "").lower() == "confirmed"
-                                and i.get("booking_date") == today):
-                                booking_found = i
-                                break
-
-                        if booking_found:
-                            break
-
-                    if booking_found:
-                        print("\n========== BOOKING DETAILS ==========")
-
-                        table_number = booking_found["table_number"]
-                        table_category = booking_found["table_category"]
-                        booking_time = booking_found["booking_time"]
-                        
-                        print("Booking ID:", booking_id)
-                        print("Table Number:", table_number)
-                        print("Table Category:", table_category)
-                        print("Booking Time:", booking_time)
-                        
-
-                        print("\nBooking verified successfully!")
-                        break
-
-                    else:
-                        print("Invalid Booking ID or booking not confirmed for today!")
+              
 
                 while True:
 
-                    choice = input("Do you want to show food menu? (yes/no): ").strip().lower()
+                    choice = input("Do you want to show food menu_card? (yes/no): ").strip().lower()
 
                     if choice == "yes":
                         ob = Show_menu()
@@ -169,11 +125,7 @@ class Add_order:
                 order = {
                     "sr_no": sr_no,
                     "order_id": order_id,
-                    "booking_id": booking_id,
                     "customer_name": customer_name,
-                    "table_number": table_number,
-                    "table_category": table_category,
-                    "booking_time": booking_time,
                     "order_items": order_items,
                     "total_amount": total,
                     "order_time": add_time,
@@ -194,7 +146,7 @@ class Add_order:
                 print("Sr. No:", sr_no)
                 print("Order ID:", order_id)
                 print("Customer:", customer_name)
-                print("Table Number:", table_number)
+                
 
                 for item in order_items:
 

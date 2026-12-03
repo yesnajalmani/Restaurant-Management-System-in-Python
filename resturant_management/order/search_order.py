@@ -36,8 +36,7 @@ class Search_order:
                         print("Sr. No:", i["sr_no"])
                         print("Order ID:", i["order_id"])
                         print("Customer Name:", i["customer_name"])
-                        print("Table Number:", i["table_number"])
-
+                        
                         print("\n========== ORDER ITEMS ==========")
 
                         for item in i["order_items"]:
