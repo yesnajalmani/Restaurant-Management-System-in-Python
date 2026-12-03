@@ -52,16 +52,11 @@ class Delete_stock:
                         print("Price:", i["price"])
                         print("Total Price:", i["total_price"])
 
-                        confirm = input(
-                            "\nAre you sure you want to delete this stock? (yes/no): "
-                        ).strip().lower()
+                        confirm = input("\nAre you sure you want to delete this stock? (yes/no): ").strip().lower()
 
                         if confirm == "yes":
 
                             data.remove(i)
-
-                            # Update Sr. No.
-
                             for index, item in enumerate(data, start=1):
                                 item["sr_no"] = index
 
@@ -72,9 +67,7 @@ class Delete_stock:
 
                                 print("\nStock deleted successfully!")
 
-                                delete_time = datetime.datetime.now().strftime(
-                                    "%d-%m-%Y %I:%M:%S %p"
-                                )
+                                delete_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
 
                                 print("Delete Time:", delete_time)
 

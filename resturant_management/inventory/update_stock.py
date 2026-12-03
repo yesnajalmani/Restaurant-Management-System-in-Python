@@ -48,9 +48,6 @@ class Update_stock:
                 if choice < 1 or choice > 5:
                     print("Invalid choice")
                     continue
-
-                # Stock ID Verification
-
                 item_id = input("Enter stock item ID : ")
 
                 if not item_id.isdigit():
@@ -68,9 +65,6 @@ class Update_stock:
                 if not found:
                     print("Stock item ID verification failed!")
                     continue
-
-                # Stock Name
-
                 if choice == 1:
 
                     name1 = input("Enter current stock name : ").strip()
@@ -86,10 +80,8 @@ class Update_stock:
 
                         for j in data:
 
-                            if (
-                                j["item_name"].lower() == name2.lower()
-                                and j["item_id"] != i["item_id"]
-                            ):
+                            if (j["item_name"].lower() == name2.lower()
+                                and j["item_id"] != i["item_id"]):
                                 duplicate = True
                                 break
 
@@ -104,20 +96,13 @@ class Update_stock:
                     else:
                         print("Stock name not found")
                         continue
-
-                # Quantity
-
                 elif choice == 2:
 
                     try:
 
-                        quantity1 = float(
-                            input("Enter current quantity : ")
-                        )
+                        quantity1 = float(input("Enter current quantity : "))
 
-                        quantity2 = float(
-                            input("Enter new quantity : ")
-                        )
+                        quantity2 = float(input("Enter new quantity : "))
 
                         if quantity2 <= 0:
                             print("Quantity must be greater than zero")
@@ -127,9 +112,7 @@ class Update_stock:
 
                             i["quantity"] = quantity2
 
-                            i["total_price"] = round(
-                                quantity2 * i["price"], 2
-                            )
+                            i["total_price"] = round(quantity2 * i["price"], 2)
 
                             print("Stock quantity updated successfully")
 
@@ -140,20 +123,13 @@ class Update_stock:
                     except ValueError:
                         print("Invalid quantity")
                         continue
-
-                # Price
-
                 elif choice == 3:
 
                     try:
 
-                        price1 = float(
-                            input("Enter current price : ")
-                        )
+                        price1 = float(input("Enter current price : "))
 
-                        price2 = float(
-                            input("Enter new price : ")
-                        )
+                        price2 = float(input("Enter new price : "))
 
                         if price2 <= 0:
                             print("Price must be greater than zero")
@@ -163,9 +139,7 @@ class Update_stock:
 
                             i["price"] = price2
 
-                            i["total_price"] = round(
-                                i["quantity"] * price2, 2
-                            )
+                            i["total_price"] = round(i["quantity"] * price2, 2)
 
                             print("Stock price updated successfully")
 
@@ -176,16 +150,11 @@ class Update_stock:
                     except ValueError:
                         print("Invalid price")
                         continue
-
-                # Add More Stock
-
                 elif choice == 4:
 
                     try:
 
-                        extra_quantity = float(
-                            input("Enter additional stock quantity : ")
-                        )
+                        extra_quantity = float(input("Enter additional stock quantity : "))
 
                         if extra_quantity <= 0:
                             print("Quantity must be greater than zero")
@@ -193,17 +162,13 @@ class Update_stock:
 
                         i["quantity"] += extra_quantity
 
-                        i["total_price"] = round(
-                            i["quantity"] * i["price"], 2
-                        )
+                        i["total_price"] = round(i["quantity"] * i["price"], 2)
 
                         print("Stock added successfully")
 
                     except ValueError:
                         print("Invalid quantity")
                         continue
-
-                # Save Updated Data
 
                 try:
 
@@ -214,8 +179,6 @@ class Update_stock:
                     print("Something went wrong:", e)
                     return
 
-                # Updated Stock Details
-
                 print("\n========== UPDATED STOCK DETAILS ==========")
 
                 print("Sr. No:", i["sr_no"])
@@ -225,9 +188,7 @@ class Update_stock:
                 print("Price Per Unit:", i["price"])
                 print("Total Price:", i["total_price"])
 
-                update_time = datetime.datetime.now().strftime(
-                    "%d-%m-%Y %I:%M:%S %p"
-                )
+                update_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
 
                 print("Update Time:", update_time)
 

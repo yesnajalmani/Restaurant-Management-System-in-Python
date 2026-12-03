@@ -14,7 +14,7 @@
         {
             "s.no": 2,
             "booking_id": 27213,
-            "table_number": 1,
+            "table_number": 2,
             "table_category": "2_seater",
             "members": 2,
             "booking_date": "28-11-2026",
@@ -38,7 +38,7 @@
         {
             "s.no": 2,
             "booking_id": 13700,
-            "table_number": 1,
+            "table_number": 2,
             "table_category": "4_seater",
             "members": 3,
             "booking_date": "1-12-2026",
@@ -49,7 +49,7 @@
         {
             "s.no": 3,
             "booking_id": 38785,
-            "table_number": 2,
+            "table_number": 3,
             "table_category": "4_seater",
             "members": 3,
             "booking_date": "1-12-2026",

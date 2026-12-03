@@ -36,31 +36,26 @@ class Delete_customer:
                                     booking_date = i["booking_date"]
                                     booking_time = i["booking_time"]
                                     table_number = i.get("table_number")
+
                                     data[category].remove(i)
                                     print("delete data successfully")
                                     delete_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
                                     print("Delete Time:", delete_time)
-                                    if (
-                                        old_status == "confirmed"
+                                    if (old_status == "confirmed"
                                         and old_category != "waiting_list"
-                                        and table_number is not None
-                                    ):
+                                        and table_number is not None):
 
                                         for j in data["waiting_list"]:
 
-                                            if (
-                                                j["table_category"] == table_category
+                                            if (j["table_category"] == table_category
                                                 and j["booking_date"] == booking_date
                                                 and j["booking_time"] == booking_time
-                                                and j["booking_status"] == "waiting"
-                                            ):
+                                                and j["booking_status"] == "waiting"):
 
                                                 j["table_number"] = table_number
                                                 j["booking_status"] = "confirmed"
 
-                                                j["update_time"] = datetime.datetime.now().strftime(
-                                                    "%d-%m-%Y %I:%M:%S %p"
-                                                )
+                                                j["update_time"] = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
 
                                                 data["waiting_list"].remove(j)
                                                 data[table_category].append(j)

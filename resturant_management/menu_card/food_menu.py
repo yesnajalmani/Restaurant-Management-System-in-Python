@@ -1,4 +1,3 @@
-
 from resturant_management.menu_card.add_menu import Add_menu
 from resturant_management.menu_card.delete_menu import Delete_menu
 from resturant_management.menu_card.search_menu import Search_menu

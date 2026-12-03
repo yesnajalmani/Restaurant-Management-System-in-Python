@@ -51,9 +51,7 @@ class Delete_bill:
                     print("Total Amount:", i["total_amount"])
                     print("Payment Status:", i["payment_status"])
 
-                    confirm = input(
-                        "\nAre you sure you want to delete this bill? (yes/no): "
-                    ).strip().lower()
+                    confirm = input("\nAre you sure you want to delete this bill? (yes/no): ").strip().lower()
 
                     if confirm == "yes":
 
@@ -66,9 +64,7 @@ class Delete_bill:
 
                             print("\nBill deleted successfully!")
 
-                            delete_time = datetime.datetime.now().strftime(
-                                "%d-%m-%Y %I:%M:%S %p"
-                            )
+                            delete_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
 
                             print("Bill Delete Time:", delete_time)
 

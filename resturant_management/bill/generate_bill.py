@@ -132,11 +132,7 @@ class Generate_bill:
                     }
 
                     data.append(dic)
-
-                    # Save Bill
-
                     try:
-
                         with open(path1, "w") as file:
                             json.dump(data, file, indent=4)
 
@@ -144,9 +140,6 @@ class Generate_bill:
                         print("Bill save error:", e)
                         data.remove(dic)
                         break
-
-                    # Display Bill
-
                     print("\n========== CUSTOMER BILL ==========")
 
                     print("Sr. No:", dic["sr_no"])
@@ -182,9 +175,6 @@ class Generate_bill:
 
             if not found:
                 print("order id verification failed!")
-
-            # Generate Another Bill
-
             while True:
 
                 print("\n1 : generate another bill")

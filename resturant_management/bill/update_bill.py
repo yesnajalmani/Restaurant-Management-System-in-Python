@@ -65,9 +65,6 @@ class Update_bill:
             if choice < 1 or choice > 6:
                 print("Invalid choice")
                 continue
-
-            # Bill ID Verification
-
             bill_id = input("Enter bill ID for verification : ").strip()
 
             found = False
@@ -82,13 +79,7 @@ class Update_bill:
             if not found:
                 print("Bill ID verification failed!")
                 continue
-
-            # Original Bill Backup
-
             old_bill = copy.deepcopy(i)
-
-            # Customer Name
-
             if choice == 1:
 
                 name1 = input("Enter current customer name : ").strip()
@@ -108,9 +99,6 @@ class Update_bill:
                 else:
                     print("Customer name not found")
                     continue
-
-            # Table Number
-
             elif choice == 2:
 
                 table1 = input("Enter current table number : ")
@@ -134,8 +122,6 @@ class Update_bill:
                 else:
                     print("Table number not found")
                     continue
-
-            # Food Item Name
 
             elif choice == 3:
 
@@ -195,9 +181,6 @@ class Update_bill:
                 else:
                     print("Food item not found")
                     continue
-
-            # Quantity
-
             elif choice == 4:
 
                 item_name = input("Enter food item name : ").strip()
@@ -210,13 +193,9 @@ class Update_bill:
 
                         try:
 
-                            quantity1 = int(
-                                input("Enter current quantity : ")
-                            )
+                            quantity1 = int(input("Enter current quantity : "))
 
-                            quantity2 = int(
-                                input("Enter new quantity : ")
-                            )
+                            quantity2 = int(input("Enter new quantity : "))
 
                             if quantity2 <= 0:
                                 print("Quantity must be greater than zero")
@@ -226,9 +205,7 @@ class Update_bill:
 
                                 j["quantity"] = quantity2
 
-                                j["item_total"] = (
-                                    j["price"] * quantity2
-                                )
+                                j["item_total"] = (j["price"] * quantity2)
 
                                 item_found = True
 
@@ -245,9 +222,6 @@ class Update_bill:
                 if not item_found:
                     print("Food item not found or quantity not updated")
                     continue
-
-            # Price
-
             elif choice == 5:
 
                 item_name = input("Enter food item name : ").strip()
@@ -259,14 +233,9 @@ class Update_bill:
                     if j["item_name"].lower() == item_name.lower():
 
                         try:
+                            price1 = float(input("Enter current price : "))
 
-                            price1 = float(
-                                input("Enter current price : ")
-                            )
-
-                            price2 = float(
-                                input("Enter new price : ")
-                            )
+                            price2 = float(input("Enter new price : "))
 
                             if not math.isfinite(price1) or not math.isfinite(price2):
                                 print("Invalid price")
@@ -280,9 +249,7 @@ class Update_bill:
 
                                 j["price"] = price2
 
-                                j["item_total"] = (
-                                    j["price"] * j["quantity"]
-                                )
+                                j["item_total"] = (j["price"] * j["quantity"])
 
                                 item_found = True
 
@@ -299,13 +266,8 @@ class Update_bill:
                 if not item_found:
                     print("Food item not found or price not updated")
                     continue
-
-            # Calculate Updated Bill
-
-            subtotal = sum(
-                item["item_total"]
-                for item in i["order_items"]
-            )
+            subtotal = sum(item["item_total"]
+                for item in i["order_items"])
 
             discount = float(i["discount"])
 
@@ -321,12 +283,7 @@ class Update_bill:
 
             i["gst"] = round(subtotal * 5 / 100, 2)
 
-            i["total_amount"] = round(
-                i["subtotal"] + i["gst"] - discount, 2
-            )
-
-            # Save Updated Data
-
+            i["total_amount"] = round(i["subtotal"] + i["gst"] - discount, 2)
             try:
 
                 with open(path1, "w") as file:
@@ -336,9 +293,6 @@ class Update_bill:
 
                 print("Something went wrong:", e)
                 continue
-
-            # Display Updated Bill
-
             print("\n========== UPDATED BILL ==========")
 
             print("Bill ID :", i["bill_id"])
@@ -363,9 +317,7 @@ class Update_bill:
             print("Discount :", i["discount"])
             print("Grand Total :", i["total_amount"])
 
-            update_time = datetime.datetime.now().strftime(
-                "%d-%m-%Y %I:%M:%S %p"
-            )
+            update_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
 
             print("Update Time:", update_time)
 

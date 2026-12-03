@@ -9,25 +9,6 @@ path1 = os.path.join(path)
 class Show_menu:
 
     def show_menu(self):
-        # try:
-        #     with open("resturant_management/json/menu.json", "r") as file:
-        #         data = json.load(file)
-        #         print("==========================================💫 MENU CARD 💫===========================================================")
-
-        #     for category in data:
-        #         print("=" * 100)
-        #         print(f"                                             {                category                        }                ")
-        #         print("=" * 100)
-
-        #         print(f"    {'s.no':<10}{'Item ID':<20}{'Item Name':<30}{'Half Price':<30}{'Full Price':<30}")
-        #         print("-" * 100)
-        #         for i in data[category]:
-        #             print(f"    {i['s.no']:<10}{i['item_id']:<20}{i['item_name']:<30}{i['item_half_price']:<30}{i['item_full_price']:<30}")
-
-        #             # print(i)
-        # except Exception as e:
-        #     print("item not found not found!",e)
-        
         try:
             with open(path1, "r") as file:
                 data = json.load(file)

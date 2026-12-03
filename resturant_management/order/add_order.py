@@ -49,11 +49,9 @@ class Add_order:
 
                         for i in table_data.get(category, []):
 
-                            if (
-                                str(i.get("booking_id", "")) == booking_id
+                            if (str(i.get("booking_id", "")) == booking_id
                                 and i.get("booking_status", "").lower() == "confirmed"
-                                and i.get("booking_date") == today
-                            ):
+                                and i.get("booking_date") == today):
                                 booking_found = i
                                 break
 
@@ -81,9 +79,7 @@ class Add_order:
 
                 while True:
 
-                    choice = input(
-                        "Do you want to show food menu? (yes/no): "
-                    ).strip().lower()
+                    choice = input("Do you want to show food menu? (yes/no): ").strip().lower()
 
                     if choice == "yes":
                         ob = Show_menu()
@@ -182,8 +178,6 @@ class Add_order:
                     "total_amount": total,
                     "order_time": add_time,
                     "status": "Pending",
-                    
-
                 }
 
                 data.append(order)
@@ -199,7 +193,6 @@ class Add_order:
 
                 print("Sr. No:", sr_no)
                 print("Order ID:", order_id)
-                # print("Staff Email:", email)
                 print("Customer:", customer_name)
                 print("Table Number:", table_number)
 
@@ -208,8 +201,7 @@ class Add_order:
                     print( item["item_name"],
                         item["food_size"],
                         "x", item["quantity"],
-                        "=", item["item_total"]
-                    )
+                        "=", item["item_total"])
 
                 print("Total Bill:", total)
                 print("Order Time:", add_time)

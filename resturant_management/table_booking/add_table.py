@@ -52,11 +52,6 @@ class Table_booking:
 
     def table_booking(self, email,today_only=False):
         try:
-            if len(data) >= 5:
-                print("admin already registered, only one admin allowed")
-                return
-
-
             print("===========: table booking :===========")
             while True:
 
@@ -216,7 +211,6 @@ class Table_booking:
                     "s.no": count,
                     "booking_id": self.uuid,
                     "table_number": table_number,
-                    # "customer_email": email,
                     "table_category": category,
                     "members": members,
                     "booking_date": booking_date,
@@ -255,9 +249,7 @@ class Table_booking:
                         return table
                     while True:
 
-                        choice = input(
-                            "Do you want to add order now? (yes/no): "
-                        ).strip().lower()
+                        choice = input("Do you want to add order now? (yes/no): ").strip().lower()
 
                         if choice == "yes":
 

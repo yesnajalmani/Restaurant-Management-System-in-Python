@@ -30,9 +30,6 @@ class Show_bills:
             bill_found = False
 
             for i in data:
-
-                # Staff can see only their own bills
-
                 if role == "staff member" and i["staff_email"].lower() != email.lower():
                     continue
 

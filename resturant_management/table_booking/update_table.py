@@ -122,12 +122,10 @@ class Update_table:
 
                                                     for j in data["waiting_list"]:
 
-                                                        if (
-                                                            j["table_category"] == table_category
+                                                        if ( j["table_category"] == table_category
                                                             and j["booking_date"] == i["booking_date"]
                                                             and j["booking_time"] == i["booking_time"]
-                                                            and j["booking_status"] == "waiting"
-                                                        ):
+                                                            and j["booking_status"] == "waiting"):
                                                             first_booking = j
                                                             break
 
@@ -144,12 +142,10 @@ class Update_table:
 
                                                             for j in data[table_category]:
 
-                                                                if (
-                                                                    j["table_number"] == table_no
+                                                                if (j["table_number"] == table_no
                                                                     and j["booking_date"] == i["booking_date"]
                                                                     and j["booking_time"] == i["booking_time"]
-                                                                    and j["booking_status"] == "confirmed"
-                                                                ):
+                                                                    and j["booking_status"] == "confirmed"):
                                                                     booked = True
                                                                     break
 
@@ -206,12 +202,10 @@ class Update_table:
 
                                                     for j in data["waiting_list"]:
 
-                                                        if (
-                                                            j["table_category"] == table_category
+                                                        if (j["table_category"] == table_category
                                                             and j["booking_date"] == i["booking_date"]
                                                             and j["booking_time"] == i["booking_time"]
-                                                            and j["booking_status"] == "waiting"
-                                                        ):
+                                                            and j["booking_status"] == "waiting"):
 
                                                             j["table_number"] = freed_table
                                                             j["booking_status"] = "confirmed"
@@ -232,9 +226,7 @@ class Update_table:
 
                                 if updated:
 
-                                    update_time = datetime.datetime.now().strftime(
-                                        "%d-%m-%Y %I:%M:%S %p"
-                                    )
+                                    update_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
 
                                     i["update_time"] = update_time
 

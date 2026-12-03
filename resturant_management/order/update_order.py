@@ -321,9 +321,7 @@ class Update_order:
                     with open(path1, "w") as file:
                         json.dump(data, file, indent=4)
 
-                    update_time = datetime.datetime.now().strftime(
-                        "%d-%m-%Y %I:%M:%S %p"
-                    )
+                    update_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
 
                     print("Update Time:", update_time)
         except Exception as e:

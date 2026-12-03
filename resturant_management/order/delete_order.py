@@ -21,7 +21,6 @@ class Delete_order:
             for i in data:
 
                 if int(i["order_id"]) == int(order_id):
-
                     data.remove(i)
                     found = True
                     break
@@ -33,10 +32,7 @@ class Delete_order:
 
                 print("delete order successfully")
 
-                delete_time = datetime.datetime.now().strftime(
-                    "%d-%m-%Y %I:%M:%S %p"
-                )
-
+                delete_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
                 print(delete_time)
 
             else:

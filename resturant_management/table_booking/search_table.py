@@ -37,7 +37,6 @@ class Search_table:
                             print("\n========== BOOKING DETAILS ==========")
                             print("Booking ID:", i["booking_id"])
                             print("Table Number:", i["table_number"])
-                            print("Customer Email:", i["customer_email"])
                             print("Table Category:", i["table_category"])
                             print("Members:", i["members"])
                             print("Booking Date:", i["booking_date"])

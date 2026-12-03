@@ -51,9 +51,7 @@ class Show_stock:
 
                 total_items = len(data)
 
-                total_stock_value = sum(
-                    i["total_price"] for i in data
-                )
+                total_stock_value = sum(i["total_price"] for i in data)
 
                 print("\n========== STOCK SUMMARY ==========")
 
