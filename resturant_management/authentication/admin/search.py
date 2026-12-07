@@ -1,6 +1,6 @@
 import json
 import os
-import getpass
+
 path=r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\staff.json"
 path1=os.path.join(path)
 
@@ -8,50 +8,79 @@ path1=os.path.join(path)
 
 class Search:
     def search(self):
-        with open(path1,"r") as file:
-            data=json.load(file)
-            
-        while True:
-            print("=========: search data :=========")
-            email = input("enter email : ")
-            password = getpass.getpass("Enter password : ")
-            found=False
+        try:
+            with open(path1,"r") as file:
+                data=json.load(file)
+                
+            while True:
+                print("\n" + "=" * 100)
+                print(" " * 38 + "💫 SEARCH STAFF 💫")
+                print("=" * 100)
 
-            for i in data:
-                if i["email"] == email and i["password"] == password:
+                email = input("Enter email : ").strip()
+                if not email:
+                    print("Email cannot be empty")
+                    continue
 
-                    print("Name:", i["name"])
-                    print("UUID:", i["uuid"])
-                    print("Age:", i["age"])
-                    print("Contact Number:", i["contact_number"])
-                    print("Email:", i["email"])
-                    print("Experience:", i["experience"])
-                    print("Address:", i.get("address", "Not added"))
-                    print("Qualification:", i.get("qualification", "Not added"))
+                found = False              
+                for i in data:
+                    if i["email"].lower() == email.lower():
+                        print("\n" + "=" * 150)
+                        print(" " * 65 + "💫 STAFF DETAILS 💫")
+                        print("=" * 150)
 
-                    found = True
-                    break
-            if not found:
-                print("------data not found-----")
+                        print(f"{'Name':<20}"
+                            f"{'UUID':<12}"
+                            f"{'Age':<8}"
+                            f"{'Contact Number':<18}"
+                            f"{'Email':<30}"
+                            f"{'Experience':<15}"
+                            f"{'Address':<25}"
+                            f"{'Qualification':<25}")
 
-            print("\n1 : search again")
-            print("2 : back to menu")
+                        print("-" * 150)
 
-            
-            ch = input("enter choice : ")
+                        qualification = i.get("qualification", [])
 
-            if not ch.isdigit():
-                print("invalid choice! please enter number")
-                continue
+                        if isinstance(qualification, list):
+                            qualification = ", ".join(qualification) if qualification else "Not added"
 
-            choice = int(ch)
+                        print(f"{i['name']:<20}"
+                            f"{i['uuid']:<12}"
+                            f"{i['age']:<8}"
+                            f"{i['contact_number']:<18}"
+                            f"{i['email']:<30}"
+                            f"{i['experience']:<15}"
+                            f"{i.get('address', 'Not added'):<25}"
+                            f"{qualification:<25}")
 
-            if choice == 1:
-                break
-            elif choice == 2:
-                return
-            else:
-                print("invalid choice")
-               
+                        print("=" * 150)
+
+                        found = True
+                        break
+                if not found:
+                    print("\n------ Staff data not found ------")
+                while True:
+                    print("\n1 : search again")
+                    print("2 : back to menu")
+
+                    
+                    ch = input("enter choice : ")
+
+                    if not ch.isdigit():
+                        print("invalid choice! please enter number")
+                        continue
+
+                    choice = int(ch)
+
+                    if choice == 1:
+                        break
+                    elif choice == 2:
+                        print("Back to Menu")
+                        return
+                    else:
+                        print("invalid choice")
+        except Exception as e:
+            print("Something went wrong:", e)
 # ob=Search()
 # ob.search()

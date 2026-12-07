@@ -1,7 +1,7 @@
 import json
 import datetime
 import os
-import getpass
+import stdiomask
 path=r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\staff.json"
 path1=os.path.join(path)
 
@@ -12,7 +12,7 @@ class Delete:
                 data=json.load(file)
             
             email = input("enter email : ")
-            password = getpass.getpass("enter password : ")
+            password = stdiomask.getpass("enter password : ",mask="*")
             if email == "" or password == "":
                 print("email and password cannot be empty")
                 return

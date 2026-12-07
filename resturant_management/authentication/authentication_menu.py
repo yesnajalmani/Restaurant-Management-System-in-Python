@@ -14,12 +14,13 @@ class Menu:
         while True:
             print("===========:", role, "menu :============")
             if role=="admin":
-                print("1 : add")
-                print("2 : search")
-                print("3 : update")
-                print("4 : delete")  
-                print("5 : show staff members details")
-                print("6 : logout")
+                print("1 : add new staff member")
+                print("2 : add staff extra details")
+                print("3 : search")
+                print("4 : update")
+                print("5 : delete")  
+                print("6 : show staff members details")
+                print("7 : logout")
 
 
             
@@ -37,22 +38,25 @@ class Menu:
 
             if role=="admin":
                 if choice==1:
+                    ob=Staff()
+                    ob.staff()
+                elif choice==2:
                     ob=Add()
                     ob.add(email)
-                elif choice==2:
+                elif choice==3:
                     ob=Search()
                     ob.search()
-                elif choice==3:
+                elif choice==4:
                     ob=Update()
                     ob.update()
-                elif choice==4:
+                elif choice==5:
                     ob=Delete()
                     ob.delete()
-                elif choice==5:
+                elif choice==6:
                     ob=Show()
                     ob.show_staff()
                                 
-                elif choice==6:
+                elif choice==7:
                     print("admin logout")
                     break
                 else:

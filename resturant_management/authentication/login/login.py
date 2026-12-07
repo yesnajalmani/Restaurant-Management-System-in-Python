@@ -1,50 +1,6 @@
-# import json
-# import os
-# path=r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\staff.json"
-# path_1=r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\admin.json"
-# path1=os.path.join(path)
-# class Login:
-    # def login(self):
-    #     while True:
-    #         email=input("enter your email : ")
-    #         password=input("enter your password : ") 
-    #         if email == "" or password == "":
-    #             print("email and password cannot be empty")
-    #             continue
-    #         found=False
-    #         for p in [path, path_1]:
-    #              if os.path.exists(p):
-    #                 with open(p,"r") as file:
-    #                     data=json.load(file)
-            
-                
-    #                 for i in data:
-    #                     if "email" in i and "password" in i:
-    #                         if i["email"]==email and i["password"]==password:
-                                
-                                
-    #                             if i["role"] == "admin":
-    #                                 print("----- Admin login successful -----")
-
-    #                             elif i["role"] == "staff member":
-    #                                 # print(i)
-    #                                 print("----- Staff login successful -----")
-    #                             found=True
-    #                             return i
-                                
-    #                             # break
-    #         if not found:              
-            
-    #             print("invalid email or password:")
-
-
-
-
-
-    
 import json
 import os
-
+import stdiomask
 path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\staff.json"
 path_1 = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\admin.json"
 
@@ -54,7 +10,7 @@ class Login:
     def admin_login(self):
 
         email = input("Enter admin email: ")
-        password = input("Enter admin password: ")
+        password = stdiomask.getpass("enter admin password : ",mask="*")
 
         if email == "" or password == "":
             print("Email and password cannot be empty")
@@ -80,7 +36,7 @@ class Login:
     def staff_login(self):
 
         email = input("Enter staff email: ")
-        password = input("Enter staff password: ")
+        password = stdiomask.getpass("enter staff password : ",mask="*")
 
         if email == "" or password == "":
             print("Email and password cannot be empty")

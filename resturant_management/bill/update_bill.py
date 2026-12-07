@@ -28,11 +28,10 @@ class Update_bill:
 
             print("\n========== UPDATE BILL ==========")
             print("1 : Customer name")
-            print("2 : Table number")
-            print("3 : Food item name")
-            print("4 : Quantity")
-            print("5 : Price")
-            print("6 : Exit")
+            print("2 : Food item name")
+            print("3 : Quantity")
+            print("4 : Price")
+            print("5 : Exit")
 
             ch = input("Enter choice : ")
 
@@ -42,7 +41,7 @@ class Update_bill:
 
             choice = int(ch)
 
-            if choice == 6:
+            if choice == 5:
 
                 while True:
 
@@ -62,7 +61,7 @@ class Update_bill:
 
                 continue
 
-            if choice < 1 or choice > 6:
+            if choice < 1 or choice > 5:
                 print("Invalid choice")
                 continue
             bill_id = input("Enter bill ID for verification : ").strip()
@@ -99,31 +98,9 @@ class Update_bill:
                 else:
                     print("Customer name not found")
                     continue
+            
+
             elif choice == 2:
-
-                table1 = input("Enter current table number : ")
-                table2 = input("Enter new table number : ")
-
-                if not table1.isdigit() or not table2.isdigit():
-                    print("Invalid table number")
-                    continue
-
-                if int(i["table_number"]) == int(table1):
-
-                    if int(table2) > 0:
-
-                        i["table_number"] = int(table2)
-                        print("Save table number successfully")
-
-                    else:
-                        print("Invalid table number")
-                        continue
-
-                else:
-                    print("Table number not found")
-                    continue
-
-            elif choice == 3:
 
                 item1 = input("Enter current food item name : ").strip()
                 item2 = input("Enter new food item name : ").strip()
@@ -181,7 +158,7 @@ class Update_bill:
                 else:
                     print("Food item not found")
                     continue
-            elif choice == 4:
+            elif choice == 3:
 
                 item_name = input("Enter food item name : ").strip()
 
@@ -222,7 +199,7 @@ class Update_bill:
                 if not item_found:
                     print("Food item not found or quantity not updated")
                     continue
-            elif choice == 5:
+            elif choice == 4:
 
                 item_name = input("Enter food item name : ").strip()
 
@@ -298,7 +275,7 @@ class Update_bill:
             print("Bill ID :", i["bill_id"])
             print("Order ID :", i["order_id"])
             print("Customer Name :", i["customer_name"])
-            print("Table Number :", i["table_number"])
+
 
             print("\n---------- FOOD ITEMS ----------")
 

@@ -2,20 +2,16 @@ import json
 import datetime
 import os
 import uuid
-import getpass
 
-admin_path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\admin.json"
 
 path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\menu.json"
 
 
 class Add_menu:
 
-    def add_menu(self, email):
+    def add_menu(self):
         try:
-            with open(admin_path, "r") as file:
-                admin_data = json.load(file)
-
+            
             if os.path.exists(path):
 
                 with open(path, "r") as file:
@@ -36,53 +32,9 @@ class Add_menu:
             return
         try:
 
-            print("===========: add food items in menu :===========")
-
             while True:
 
-                verify_email = input("enter admin email for verification : ")
-
-                found = False
-
-                for i in admin_data:
-
-                    if i["email"] == verify_email and i["email"] == email:
-                        found = True
-                        break
-
-                if found:
-                    break
-
-                else:
-                    with open("resturant_management/log/error.log", "a") as file:
-                        file.write(f"[{datetime.datetime.now()}] [ERROR] - invalid email - {verify_email}\n")
-
-                    print("Email verification failed! Please enter again.")
-
-            while True:
-
-                verify_password = getpass.getpass("enter password for verification : ")
-
-                found = False
-
-                for i in admin_data:
-
-                    if i["password"] == verify_password and i["email"] == email:
-                        found = True
-                        break
-
-                if found:
-                    break
-
-                else:
-                    with open("resturant_management/log/error.log", "a") as file:
-                        file.write(f"[{datetime.datetime.now()}] [ERROR] - invalid password\n")
-
-                    print("password verification failed! Please enter again.")
-
-            while True:
-
-                print("===============add menu================")
+                print("\n===========: ADD FOOD ITEMS IN MENU :===========")
                 print("1. fast_food")
                 print("2. non_veg_dishes")
                 print("3. veg_dishes")
@@ -113,7 +65,7 @@ class Add_menu:
 
                 elif choice == "7":
                     print("----======exit=======----")
-                    break
+                    return
 
                 else:
                     print("Invalid choice!")
@@ -229,6 +181,7 @@ class Add_menu:
                     break
 
                 elif choice == "2":
+                    print("Back to Menu")
                     return
 
                 else:
@@ -239,4 +192,4 @@ class Add_menu:
 
 
 # ob = Add_menu()
-# ob.add_menu("yesna@gmail.com")
+# ob.add_menu()

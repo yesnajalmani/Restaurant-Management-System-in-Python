@@ -47,7 +47,7 @@ class Food_menu:
 
                 if choice == 1:
                     ob = Add_menu()
-                    ob.add_menu(email)
+                    ob.add_menu()
 
                 elif choice == 2:
                     ob = Search_menu()

@@ -119,7 +119,6 @@ class Generate_bill:
                         "order_id": i["order_id"],
                         "staff_email": email,
                         "customer_name": i["customer_name"],
-                        "table_number": i["table_number"],
                         "order_items": i["order_items"],
                         "subtotal": subtotal,
                         "gst": gst,
@@ -147,7 +146,6 @@ class Generate_bill:
                     print("Order ID:", order_id)
                     print("Staff Email:", email)
                     print("Customer:", i["customer_name"])
-                    print("Table Number:", i["table_number"])
 
                     print("\n---------- FOOD ITEMS ----------")
 

@@ -2,7 +2,7 @@ import json
 import uuid
 import datetime
 import os
-import getpass
+import stdiomask
 
 path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\admin.json"
 path1 = os.path.join(path)
@@ -83,7 +83,7 @@ class Admin():
 
             while True:
 
-                self.password = getpass.getpass("enter your password : ")
+                self.password = stdiomask.getpass("enter your password : ",mask="*")
 
                 if len(self.password) >= 4 and self.password.isalnum():
                     break
@@ -94,7 +94,7 @@ class Admin():
 
                     print("incorrect password, please try again")
             while True:
-                self.confirm_password = getpass.getpass("enter your confirm password : ")
+                self.confirm_password = stdiomask.getpass("enter your confirm password : ",mask="*")
 
                 if self.password == self.confirm_password:
                     break

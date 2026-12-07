@@ -1,12 +1,10 @@
 import json
 import datetime
 import os
-import getpass
+
 
 path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\menu.json"
 path1 = os.path.join(path)
-
-admin_path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\admin.json"
 
 
 class Delete_menu:
@@ -14,49 +12,10 @@ class Delete_menu:
     def delete_menu(self):
 
         try:
-            with open(admin_path, "r") as file:
-                admin_data = json.load(file)
-
-            found = False
-
             while True:
 
-                email = input("enter admin email : ")
-
-                for i in admin_data:
-
-                    if i["email"].lower() == email.lower() and i["role"] == "admin":
-                        found = True
-                        break
-
-                if found:
-                    break
-
-                else:
-                    print("invalid admin email")
-
-            while True:
-
-                password = getpass.getpass("enter admin password : ")
-
-                found = False
-
-                for i in admin_data:
-
-                    if i["email"] == email and i["password"] == password:
-                        found = True
-                        break
-
-                if found:
-                    break
-
-                else:
-                    print("invalid admin password")
-
-            with open(path1, "r") as file:
-                data = json.load(file)
-
-            while True:
+                with open(path1, "r") as file:
+                    data = json.load(file)
 
                 item_id = input("enter item id : ")
 

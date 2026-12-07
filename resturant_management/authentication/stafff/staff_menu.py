@@ -3,7 +3,7 @@ from resturant_management.authentication.admin.delete import Delete
 from resturant_management.authentication.admin.search import Search
 from resturant_management.authentication.admin.update import Update
 from resturant_management.authentication.admin.show import Show
-
+from resturant_management.authentication.stafff.staff import Staff
 
 class Staff_Menu:
     def staff_menu(self,email,role):
@@ -11,12 +11,13 @@ class Staff_Menu:
                 print("===========:", role, "menu :============")
                 if role=="admin":
                     print("===========:staff management :============")
-                    print("1 : add")
-                    print("2 : search")
-                    print("3 : update")
-                    print("4 : delete")  
-                    print("5 : show staff members details")
-                    print("6 : logout")
+                    print("1 : add new staff member")
+                    print("2 : add staff extra details")
+                    print("3 : search")
+                    print("4 : update")
+                    print("5 : delete")  
+                    print("6 : show staff members details")
+                    print("7 : logout")
                     ch = input("enter choice : ")
 
                     if not ch.isdigit():
@@ -24,24 +25,26 @@ class Staff_Menu:
                         continue
 
                     choice = int(ch)
-                    
                     if choice==1:
+                        ob=Staff()
+                        ob.staff()
+                    if choice==2:
                         ob=Add()
-                        ob.add(email)
-                    elif choice==2:
+                        ob.add()
+                    elif choice==3:
                         ob=Search()
                         ob.search()
-                    elif choice==3:
+                    elif choice==4:
                         ob=Update()
                         ob.update()
-                    elif choice==4:
+                    elif choice==5:
                         ob=Delete()
                         ob.delete()
-                    elif choice==5:
+                    elif choice==6:
                         ob=Show()
                         ob.show_staff()
                                     
-                    elif choice==6:
+                    elif choice==7:
                         print("admin logout")
                         break
                     else:

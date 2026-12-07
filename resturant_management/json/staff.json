@@ -1,7 +1,7 @@
 [
     {
         "SR.NO": 1,
-        "name": "afreen",
+        "name": "afreen khan",
         "uuid": 1580,
         "age": "19",
         "contact_number": "9876543210",
@@ -9,7 +9,14 @@
         "password": "123456789",
         "experience": "3years",
         "role": "staff member",
-        "signup_time": "19-11-2026 05:14:54 PM"
+        "signup_time": "19-11-2026 05:14:54 PM",
+        "address": "dholpur",
+        "number": "1123456789",
+        "qualification": [
+            "ba",
+            "bca"
+        ],
+        "add_time": "07-12-2026 12:09:07 PM"
     },
     {
         "SR.NO": 2,
@@ -33,7 +40,14 @@
         "password": "123456",
         "experience": "2 years",
         "role": "staff member",
-        "signup_time": "24-11-2026 11:13:14 AM"
+        "signup_time": "24-11-2026 11:13:14 AM",
+        "address": "dholpur",
+        "number": "0982637282",
+        "qualification": [
+            "bca",
+            "ba"
+        ],
+        "add_time": "07-12-2026 06:22:15 PM"
     },
     {
         "SR.NO": 4,

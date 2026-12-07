@@ -46,8 +46,7 @@ class Search_bill:
                     print("Order ID :", i["order_id"])
                     print("Staff Email :", i["staff_email"])
                     print("Customer Name :", i["customer_name"])
-                    print("Table Number :", i["table_number"])
-
+                    
                     print("\n----------- ORDER ITEMS -----------")
 
                     for item in i["order_items"]:

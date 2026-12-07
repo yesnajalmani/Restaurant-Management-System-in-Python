@@ -1,17 +1,6 @@
 {
     "2_seater": [
         {
-            "s.no": 1,
-            "booking_id": 413,
-            "table_number": 1,
-            "table_category": "2_seater",
-            "members": 2,
-            "booking_date": "28-11-2026",
-            "booking_time": "01:00 PM",
-            "booking_status": "confirmed",
-            "add_time": "27-11-2026 10:03:17 PM"
-        },
-        {
             "s.no": 2,
             "booking_id": 27213,
             "table_number": 2,
@@ -25,17 +14,6 @@
     ],
     "4_seater": [
         {
-            "s.no": 1,
-            "booking_id": 53523,
-            "table_number": 1,
-            "table_category": "4_seater",
-            "members": 4,
-            "booking_date": "1-12-2026",
-            "booking_time": "12:00 PM",
-            "booking_status": "confirmed",
-            "add_time": "27-11-2026 09:14:18 PM"
-        },
-        {
             "s.no": 2,
             "booking_id": 13700,
             "table_number": 2,
@@ -45,17 +23,6 @@
             "booking_time": "01:00 PM",
             "booking_status": "confirmed",
             "add_time": "27-11-2026 09:14:44 PM"
-        },
-        {
-            "s.no": 3,
-            "booking_id": 38785,
-            "table_number": 3,
-            "table_category": "4_seater",
-            "members": 3,
-            "booking_date": "1-12-2026",
-            "booking_time": "01:00 PM",
-            "booking_status": "confirmed",
-            "add_time": "27-11-2026 09:17:30 PM"
         },
         {
             "s.no": 4,
@@ -111,6 +78,17 @@
             "booking_time": "05:00 PM",
             "booking_status": "confirmed",
             "add_time": "03-12-2026 03:41:09 PM"
+        },
+        {
+            "s.no": 8,
+            "booking_id": 59763,
+            "table_number": 1,
+            "table_category": "4_seater",
+            "members": 3,
+            "booking_date": "20-12-2026",
+            "booking_time": "02:00 PM",
+            "booking_status": "confirmed",
+            "add_time": "07-12-2026 06:46:24 PM"
         }
     ],
     "6_seater": [

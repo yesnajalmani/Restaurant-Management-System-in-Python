@@ -39,7 +39,6 @@ class Show_bills:
                     f"{i['sr_no']:<10} "
                     f"{i['bill_id']:<40} "
                     f"{i['customer_name']:<20} "
-                    f"{i['table_number']:<12} "
                     f"{i['total_amount']:<15} "
                     f"{i['payment_status']:<15}"
                 )

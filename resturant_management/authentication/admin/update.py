@@ -56,7 +56,7 @@ class Update:
 
                                 
                             else:
-                                print("invalid number")
+                                print("invalid name")
                             break
 
                     if not found:

@@ -47,7 +47,6 @@ class Delete_bill:
                     print("Bill ID:", i["bill_id"])
                     print("Order ID:", i["order_id"])
                     print("Customer Name:", i["customer_name"])
-                    print("Table Number:", i["table_number"])
                     print("Total Amount:", i["total_amount"])
                     print("Payment Status:", i["payment_status"])
 

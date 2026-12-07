@@ -14,7 +14,7 @@ class Search_menu:
 
             while True:
 
-                print("=========: search data :=========")
+                print("=========: 💫SEARCH MENU💫 :=========")
 
                 item_name = input("enter item name : ").strip()
 
@@ -30,7 +30,25 @@ class Search_menu:
 
                         if i["item_name"].lower() == item_name.lower():
 
-                            print("\nitem details : ", i)
+                            print("\n" + "=" * 100)
+                            print(f"                         💫 {category.upper()} 💫  ")
+                            print("=" * 100)
+
+                            print(f"{'s.no':<10}"
+                                f"{'Item ID':<20}"
+                                f"{'Item Name':<30}"
+                                f"{'Half Price':<20}"
+                                f"{'Full Price':<20}")
+
+                            print("-" * 100)
+
+                            print(f"{i['s.no']:<10}"
+                                f"{i['item_id']:<20}"
+                                f"{i['item_name']:<30}"
+                                f"{i['item_half_price']:<20}"
+                                f"{i['item_full_price']:<20}")
+
+                            print("=" * 100)
                             found = True
                             break
 
@@ -39,9 +57,7 @@ class Search_menu:
 
                 if not found:
                     print("------data not found-----")
-        except Exception as e:
-            print("Something went wrong : ", e)
-        try:
+
                 while True:
 
                     print("\n1 : search again")

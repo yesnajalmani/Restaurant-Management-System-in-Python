@@ -1,7 +1,7 @@
 import json
 import datetime
 import os
-import getpass
+
 
 path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\staff.json"
 
@@ -9,83 +9,88 @@ path1 = os.path.join(path)
 
 
 class Add:
-    def add(self,email):
-        with open(path1, "r") as file:
-            data = json.load(file)
-        print("===========: add extra details :===========")
-        
-        verify_email = input("enter staff email for verification : ")
-        verify_password = getpass.getpass("enter password for verification : ")
-        found = False
+    def add(self):
+        try:
+            with open(path1, "r") as file:
+                data = json.load(file)
+            while True:
+                print("\n===========: ADD EXTRA DETAILS :===========")
+            
+                email = input("Enter staff email : ").strip()
 
-        for i in data:
+                found = False
 
-            if i["email"] == verify_email and i["password"] == verify_password and i["email"] == email:
+                for i in data:
+                    if i["email"].lower() == email.lower():
+                        found = True
+                        staff = i
+                        break
 
-                found = True
-        
-                address=input("enter address : ")
+                if not found:
+                    print("Staff email not found!")
+                else:
+
+                    address = input("Enter address : ").strip()
+                    while True:
+                        another_number=input("enter second/other number : ")
+                        if another_number.isdigit() and len(another_number) == 10:             
+                            break
+                        else:
+                            print("invalid number")
                     
-                while True:
-                    another_number=input("enter second/other number : ")
-                    if another_number.isdigit() and len(another_number) == 10:             
-                        break
-                    else:
-                        print("invalid number")
-                
-                while True:
+                    while True:
 
-                    qualification = input("enter how many qualification :-")
+                        qualification = input("enter how many qualification :-")
 
-                    if qualification.isdigit() and int(qualification) > 0:
-                        qualification = int(qualification)
-                        break
+                        if qualification.isdigit() and int(qualification) > 0:
+                            qualification = int(qualification)
+                            break
 
-                    else:
-                        print("invalid qualification")
+                        else:
+                            print("invalid qualification")
 
-                dic = {}
-                dic["qualification"] = []
+                    dic = {}
+                    dic["qualification"] = []
 
-                for j in range(qualification):
+                    for j in range(qualification):
 
-                    q = input("enter qualification :-")
+                        q = input(f"Enter qualification {j+1} : ")
 
-                    dic["qualification"].append(q)
+                        dic["qualification"].append(q)
 
-                    print(dic["qualification"])
-                
+                        # print(dic["qualification"])
+                    
 
-                add_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
+                    add_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
 
-                
-                i.update({
-                    "address": address,
-                    "number": another_number,
-                    "qualification": dic["qualification"],
-                    "add_time": add_time
-                })
-                
-                with open(path1,"w") as file:
-                    json.dump(data,file,indent=4)
-                print("data save successfully")
-                break
-        if not found:
-            print("email verification failed!")
+                    
+                    staff.update({
+                        "address": address,
+                        "number": another_number,
+                        "qualification": dic["qualification"],
+                        "add_time": add_time
+                    })
+                    
+                    with open(path1,"w") as file:
+                        json.dump(data,file,indent=4)
+                    print("\nData save successfully!")
+                    break
+            while True:
+                print("\n1 : add again")
+                print("2 : back to menu")
 
-        while True:
-            print("\n1 : add again")
-            print("2 : back to menu")
+                choice = input("enter choice : ")
 
-            choice = input("enter choice : ")
+                if choice == "1":
+                    break
 
-            if choice == "1":
-                break
-
-            elif choice == "2":
-                return
-            else:
-                print("invalid choice")
+                elif choice == "2":
+                    print("Back to Menu")
+                    return
+                else:
+                    print("invalid choice")
+        except Exception as e:
+            print("Something went wrong:", e)
 
 
 # ob=Add()

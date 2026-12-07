@@ -62,7 +62,7 @@ class Order_menu:
                                 
                 elif choice == 5:
                     ob = Show_order()
-                    ob.show_order(email, role)
+                    ob.show_order()
 
                 elif choice == 6:
                     print("Order Management Logout")

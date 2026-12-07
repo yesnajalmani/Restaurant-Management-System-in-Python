@@ -218,14 +218,6 @@
         "booking_time": "09:00 PM",
         "order_items": [
             {
-                "item_id": 82641,
-                "item_name": "veg_burger",
-                "food_size": "Full",
-                "price": 90,
-                "quantity": 2,
-                "item_total": 180
-            },
-            {
                 "item_id": 35485,
                 "item_name": "kajukalti",
                 "food_size": "Full",
@@ -290,7 +282,7 @@
                 "item_total": 600
             }
         ],
-        "total_amount": 3700,
+        "total_amount": 3520,
         "order_time": "29-11-2026 09:24:02 PM",
         "status": "Pending"
     },
@@ -336,6 +328,42 @@
         ],
         "total_amount": 320,
         "order_time": "03-12-2026 04:03:42 PM",
+        "status": "Pending"
+    },
+    {
+        "sr_no": 10,
+        "order_id": 36149,
+        "customer_name": "afreen",
+        "order_items": [
+            {
+                "item_id": 25477,
+                "item_name": "roll",
+                "food_size": "Full",
+                "price": 50,
+                "quantity": 2,
+                "item_total": 100
+            }
+        ],
+        "total_amount": 100,
+        "order_time": "07-12-2026 03:16:45 PM",
+        "status": "Pending"
+    },
+    {
+        "sr_no": 11,
+        "order_id": 2594,
+        "customer_name": "rafiya",
+        "order_items": [
+            {
+                "item_id": 57914,
+                "item_name": "dryfruiticecream",
+                "food_size": "Full",
+                "price": 150,
+                "quantity": 2,
+                "item_total": 300
+            }
+        ],
+        "total_amount": 300,
+        "order_time": "07-12-2026 06:54:12 PM",
         "status": "Pending"
     }
 ]

@@ -197,6 +197,15 @@
             "item_full_price": 150,
             "category": "fast_food",
             "add_time": "23-11-2026 12:04:55 PM"
+        },
+        {
+            "s.no": 23,
+            "item_id": 35301,
+            "item_name": "spring roll",
+            "item_half_price": 50,
+            "item_full_price": 100,
+            "category": "fast_food",
+            "add_time": "07-12-2026 11:15:19 AM"
         }
     ],
     "non_veg_dishes": [
@@ -379,6 +388,15 @@
             "item_full_price": 220,
             "category": "non_veg_dishes",
             "add_time": "21-11-2026 11:20:20 AM"
+        },
+        {
+            "s.no": 21,
+            "item_id": 62247,
+            "item_name": "keema kalegi",
+            "item_half_price": 60,
+            "item_full_price": 110,
+            "category": "non_veg_dishes",
+            "add_time": "07-12-2026 06:37:56 PM"
         }
     ],
     "veg_dishes": [
@@ -561,6 +579,15 @@
             "item_full_price": 100,
             "category": "veg_dishes",
             "add_time": "21-11-2026 11:08:00 AM"
+        },
+        {
+            "s.no": 21,
+            "item_id": 21860,
+            "item_name": "veg pulao",
+            "item_half_price": 40,
+            "item_full_price": 70,
+            "category": "veg_dishes",
+            "add_time": "07-12-2026 06:38:29 PM"
         }
     ],
     "roti_paratha": [

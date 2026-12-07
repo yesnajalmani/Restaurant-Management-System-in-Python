@@ -317,5 +317,53 @@
         "payment_mode": "card",
         "payment_status": "unpaid",
         "bill_time": "29-11-2026 09:25:49 PM"
+    },
+    {
+        "sr_no": 1,
+        "bill_id": "BILL40845",
+        "order_id": 2594,
+        "staff_email": "yesna@gmail.com",
+        "customer_name": "rafiya",
+        "order_items": [
+            {
+                "item_id": 57914,
+                "item_name": "dryfruiticecream",
+                "food_size": "Full",
+                "price": 150,
+                "quantity": 2,
+                "item_total": 300
+            }
+        ],
+        "subtotal": 300.0,
+        "gst": 15.0,
+        "discount": 20.0,
+        "total_amount": 295.0,
+        "payment_mode": "upi",
+        "payment_status": "paid",
+        "bill_time": "07-12-2026 07:05:52 PM"
+    },
+    {
+        "sr_no": 1,
+        "bill_id": "BILL32134",
+        "order_id": 36149,
+        "staff_email": "yesna@gmail.com",
+        "customer_name": "afreen",
+        "order_items": [
+            {
+                "item_id": 25477,
+                "item_name": "roll",
+                "food_size": "Full",
+                "price": 50,
+                "quantity": 4,
+                "item_total": 200
+            }
+        ],
+        "subtotal": 200,
+        "gst": 10.0,
+        "discount": 20.0,
+        "total_amount": 190.0,
+        "payment_mode": "upi",
+        "payment_status": "paid",
+        "bill_time": "07-12-2026 07:08:00 PM"
     }
 ]

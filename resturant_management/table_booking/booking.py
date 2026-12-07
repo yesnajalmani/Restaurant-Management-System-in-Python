@@ -22,7 +22,7 @@ class Table_menu:
                 print("2 : Search Table Booking")
                 print("3 : Update Table Booking")
                 print("4 : Delete Table Booking")
-                print("5 : Show Table Details")
+                print("5 : Show Table Booking")
                 print("6 : Logout")
 
             else:
