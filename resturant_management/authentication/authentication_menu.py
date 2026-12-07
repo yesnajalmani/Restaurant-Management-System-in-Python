@@ -10,72 +10,75 @@ from admin.show import Show
 
 
 class Menu:
-    def menu(self,email,role):   
-        while True:
-            print("===========:", role, "menu :============")
-            if role=="admin":
-                print("1 : add new staff member")
-                print("2 : add staff extra details")
-                print("3 : search")
-                print("4 : update")
-                print("5 : delete")  
-                print("6 : show staff members details")
-                print("7 : logout")
+    def menu(self,email,role):  
+        try: 
+            while True:
+                print("===========:", role, "menu :============")
+                if role=="admin":
+                    print("1 : add new staff member")
+                    print("2 : add staff extra details")
+                    print("3 : search")
+                    print("4 : update")
+                    print("5 : delete")  
+                    print("6 : show staff members details")
+                    print("7 : logout")
 
 
+                
+                elif role == "staff member":
+                    print("1 : search")
+                    print("2 : logout")
             
-            elif role == "staff member":
-                print("1 : search")
-                print("2 : logout")
+                ch = input("enter choice : ")
+
+                if not ch.isdigit():
+                    print("invalid choice")
+                    continue
+
+                choice = int(ch)
+
+                if role=="admin":
+                    if choice==1:
+                        ob=Staff()
+                        ob.staff()
+                    elif choice==2:
+                        ob=Add()
+                        ob.add(email)
+                    elif choice==3:
+                        ob=Search()
+                        ob.search()
+                    elif choice==4:
+                        ob=Update()
+                        ob.update()
+                    elif choice==5:
+                        ob=Delete()
+                        ob.delete()
+                    elif choice==6:
+                        ob=Show()
+                        ob.show_staff()
+                                    
+                    elif choice==7:
+                        print("admin logout")
+                        break
+                    else:
+                        print("invalid choice:")
+                        
+
+
+                elif role == "staff member":
+                    if choice == 1:
+                        ob = Search()
+                        ob.search()
+
+                    elif choice == 2:
+                        print("staff logout")
+                        break
+
+                    else:
+                        print("access denied! you have no permission, only admin has permission :")
+        except Exception as e:
+            print("error : e")
         
-            ch = input("enter choice : ")
-
-            if not ch.isdigit():
-                print("invalid choice")
-                continue
-
-            choice = int(ch)
-
-            if role=="admin":
-                if choice==1:
-                    ob=Staff()
-                    ob.staff()
-                elif choice==2:
-                    ob=Add()
-                    ob.add(email)
-                elif choice==3:
-                    ob=Search()
-                    ob.search()
-                elif choice==4:
-                    ob=Update()
-                    ob.update()
-                elif choice==5:
-                    ob=Delete()
-                    ob.delete()
-                elif choice==6:
-                    ob=Show()
-                    ob.show_staff()
-                                
-                elif choice==7:
-                    print("admin logout")
-                    break
-                else:
-                    print("invalid choice:")
-                    
-
-
-            elif role == "staff member":
-                if choice == 1:
-                    ob = Search()
-                    ob.search()
-
-                elif choice == 2:
-                    print("staff logout")
-                    break
-
-                else:
-                    print("access denied! you have no permission, only admin has permission :")
-
 # ob=Menu()
 # ob.menu()
 while True:

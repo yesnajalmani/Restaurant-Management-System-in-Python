@@ -179,7 +179,7 @@ class Add_order:
                     print("error : ",e)
                     return
         except Exception as e :
-                    print("something wents wrong : ",e)
+            print("something wents wrong : ",e)
 
 # ob = Add_order()
 # ob.add_order("afreen@gmail.com")

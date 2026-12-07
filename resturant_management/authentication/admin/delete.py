@@ -8,49 +8,52 @@ path1=os.path.join(path)
 
 class Delete:
     def delete(self):
-            with open(path1,"r") as file:
-                data=json.load(file)
-            
-            email = input("enter email : ")
-            password = stdiomask.getpass("enter password : ",mask="*")
-            if email == "" or password == "":
-                print("email and password cannot be empty")
-                return
-            found=False
-            for i in data:
-                if i["email"] == email and i["password"] == password:
-                    data.remove(i)
-                    found = True
-                    break
-            if found:
-                    with open(path1,'w') as file:
-                        json.dump(data,file,indent=4)
-                    print("delete data successfully")
-                    delete_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
-                                
-                    print(delete_time)
-            else:
-                    print("data not found")
-            
-            while True:
-                print("\n1 : delete again")
-                print("2 : back to menu")
-
+            try:
+                with open(path1,"r") as file:
+                    data=json.load(file)
                 
-                ch = input("enter choice : ")
-
-                if not ch.isdigit():
-                    print("invalid choice! please enter number")
-                    continue
-
-                choice = int(ch)
-
-                if choice == 1:
-                    break
-                elif choice == 2:
+                email = input("enter email : ")
+                password = stdiomask.getpass("enter password : ",mask="*")
+                if email == "" or password == "":
+                    print("email and password cannot be empty")
                     return
+                found=False
+                for i in data:
+                    if i["email"] == email and i["password"] == password:
+                        data.remove(i)
+                        found = True
+                        break
+                if found:
+                        with open(path1,'w') as file:
+                            json.dump(data,file,indent=4)
+                        print("delete data successfully")
+                        delete_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
+                                    
+                        print(delete_time)
                 else:
-                    print("invalid choice")
+                        print("data not found")
+            
+                while True:
+                    print("\n1 : delete again")
+                    print("2 : back to menu")
+
                     
+                    ch = input("enter choice : ")
+
+                    if not ch.isdigit():
+                        print("invalid choice! please enter number")
+                        continue
+
+                    choice = int(ch)
+
+                    if choice == 1:
+                        break
+                    elif choice == 2:
+                        return
+                    else:
+                        print("invalid choice")
+            except Exception as e :
+                print("error : ",e)
+      
 
 

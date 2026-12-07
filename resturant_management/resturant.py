@@ -13,138 +13,144 @@ from resturant_management.inventory.inventory_menu import Inventory_menu
 class Menu_management:
 
     def main_menu(self):
+        try:
 
-        while True:
+            while True:
 
-            print("\n================================")
-            print("   RESTAURANT MANAGEMENT SYSTEM")
-            print("================================")
-            print("1. Admin Sign In")
-            print("2. Staff Sign In")
-            print("3. Staff Registration")
-            print("4. Exit")
-
-
-            choice = input("Enter your choice: ")
-
-            if not choice.isdigit():
-                print("Invalid choice! Please enter a number.")
-                continue
-
-            choice = int(choice)
+                print("\n================================")
+                print("   RESTAURANT MANAGEMENT SYSTEM")
+                print("================================")
+                print("1. Admin Sign In")
+                print("2. Staff Sign In")
+                print("3. Staff Registration")
+                print("4. Exit")
 
 
-            if choice == 1:
+                choice = input("Enter your choice: ")
 
-                obj = Login()
-                user = obj.admin_login()
+                if not choice.isdigit():
+                    print("Invalid choice! Please enter a number.")
+                    continue
 
-                if user:
+                choice = int(choice)
 
-                    email = user["email"]
-                    role = user["role"]
 
-                    print("\nWelcome Admin")
+                if choice == 1:
 
-                    self.dashboard(email, role)
+                    obj = Login()
+                    user = obj.admin_login()
 
-  
-            elif choice == 2:
+                    if user:
 
-                obj = Login()
-                user = obj.staff_login()
+                        email = user["email"]
+                        role = user["role"]
 
-                if user:
+                        print("\nWelcome Admin")
 
-                    email = user["email"]
-                    role = user["role"]
+                        self.dashboard(email, role)
 
-                    print("\nWelcome Staff Member")
+    
+                elif choice == 2:
 
-                    self.dashboard(email, role)
+                    obj = Login()
+                    user = obj.staff_login()
 
-            elif choice == 3:
+                    if user:
 
-                print("\n========== STAFF REGISTRATION ==========")
+                        email = user["email"]
+                        role = user["role"]
 
-                obj = Staff()
-                obj.staff()
+                        print("\nWelcome Staff Member")
 
-            elif choice == 4:
+                        self.dashboard(email, role)
 
-                print("Thank you for using Restaurant Management System!")
-                break
+                elif choice == 3:
 
-            else:
-                print("Invalid choice! Please try again.")
+                    print("\n========== STAFF REGISTRATION ==========")
 
-    def dashboard(self, email, role):
+                    obj = Staff()
+                    obj.staff()
 
-        while True:
+                elif choice == 4:
 
-            print("\n================================")
-            print("       RESTAURANT DASHBOARD")
-            print("================================")
+                    print("Thank you for using Restaurant Management System!")
+                    break
 
-            print("Email:", email)
-            print("Role:", role)
-
-            print("\n1. Staff Management")
-            print("2. Food Management")
-            print("3. Table Management")
-            print("4. Order Management")
-            print("5. Bill Management")
-            print("6. Inventory Management")
-            print("7. Logout")
-
-            choice = input("\nEnter your choice: ")
-
-            if not choice.isdigit():
-                print("Invalid choice! Please enter a number.")
-                continue
-
-            choice = int(choice)
-
-            if choice == 1:
-
-                if role == "admin":
-                    obj = Staff_Menu()
-                    obj.staff_menu(email, role)
                 else:
-                    print("Access denied! Only admin can manage staff.")
+                    print("Invalid choice! Please try again.")
+        except Exception as e:
+            print("error : e")
+        
+    def dashboard(self, email, role):
+        try:
 
-            elif choice == 2:
+            while True:
 
-                obj = Food_menu()
-                obj.food_menu(email, role)
-            elif choice == 3:
+                print("\n================================")
+                print("       RESTAURANT DASHBOARD")
+                print("================================")
 
-                obj = Table_menu()
-                obj.table_menu(email, role)
+                print("Email:", email)
+                print("Role:", role)
 
-            elif choice == 4:
+                print("\n1. Staff Management")
+                print("2. Food Management")
+                print("3. Table Management")
+                print("4. Order Management")
+                print("5. Bill Management")
+                print("6. Inventory Management")
+                print("7. Logout")
 
-                obj = Order_menu()
-                obj.order_menu(email, role)
+                choice = input("\nEnter your choice: ")
 
-            elif choice == 5:
+                if not choice.isdigit():
+                    print("Invalid choice! Please enter a number.")
+                    continue
 
-                obj = Bill_menu()
-                obj.bill_menu(email, role)
+                choice = int(choice)
+
+                if choice == 1:
+
+                    if role == "admin":
+                        obj = Staff_Menu()
+                        obj.staff_menu(email, role)
+                    else:
+                        print("Access denied! Only admin can manage staff.")
+
+                elif choice == 2:
+
+                    obj = Food_menu()
+                    obj.food_menu(email, role)
+                elif choice == 3:
+
+                    obj = Table_menu()
+                    obj.table_menu(email, role)
+
+                elif choice == 4:
+
+                    obj = Order_menu()
+                    obj.order_menu(email, role)
+
+                elif choice == 5:
+
+                    obj = Bill_menu()
+                    obj.bill_menu(email, role)
 
 
-            elif choice == 6:
-                obj = Inventory_menu()
-                obj.inventory_menu(email,role)
+                elif choice == 6:
+                    obj = Inventory_menu()
+                    obj.inventory_menu(email,role)
 
-            elif choice == 7:
+                elif choice == 7:
 
-                print(role, "logout successfully!")
-                break
+                    print(role, "logout successfully!")
+                    break
 
-            else:
-                print("Invalid choice! Please try again.")
-
+                else:
+                    print("Invalid choice! Please try again.")
+        except Exception as e:
+            print("error : e")
+        
 
 # if __name__ == "__main__":
 

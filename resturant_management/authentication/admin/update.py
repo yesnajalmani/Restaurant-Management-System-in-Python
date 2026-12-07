@@ -8,211 +8,214 @@ path1=os.path.join(path)
 class Update:
 
     def update(self):
-        with open(path1,"r+") as file:
-            data=json.load(file)
+        try:
+            with open(path1,"r+") as file:
+                data=json.load(file)
 
-            while True:
-                print("======================")
-                print("1 : name")
-                print("2 : number")
-                print("3 : email")
-                print("4 : password")
-                print("5 : exit")
+                while True:
+                    print("======================")
+                    print("1 : name")
+                    print("2 : number")
+                    print("3 : email")
+                    print("4 : password")
+                    print("5 : exit")
 
-                ch = input("enter choice : ")
+                    ch = input("enter choice : ")
 
-                if not ch.isdigit():
-                    print("invalid choice! please enter number")
-                    continue
+                    if not ch.isdigit():
+                        print("invalid choice! please enter number")
+                        continue
 
-                choice = int(ch)
+                    choice = int(ch)
 
-                if choice == 1:
+                    if choice == 1:
 
-                    email = input("enter email for verification : ")
-                    found = False
+                        email = input("enter email for verification : ")
+                        found = False
 
-                    for i in data:
+                        for i in data:
 
-                        if i["email"] == email:
+                            if i["email"] == email:
 
-                            found = True
+                                found = True
 
-                            name1 = input("enter current name : ")
-                            name2 = input("enter new name : ")
+                                name1 = input("enter current name : ")
+                                name2 = input("enter new name : ")
 
-                            if i["name"] == name1:
-                                if len(name2) >= 3 and name2.replace(" ", "").isalpha():
+                                if i["name"] == name1:
+                                    if len(name2) >= 3 and name2.replace(" ", "").isalpha():
 
-                                    i["name"] = name2
-
-                                    with open(path1, "w") as file:
-                                        json.dump(data, file, indent=4)
-
-                                    print("save name successfully")
-
-                                else:
-                                    print("name not found")
-
-                                
-                            else:
-                                print("invalid name")
-                            break
-
-                    if not found:
-                        print("email verification failed!")
-                        
-                elif choice == 2:
-
-                    email = input("enter email for verification : ")
-                    found = False
-
-                    for i in data:
-
-                        if i["email"] == email:
-
-                            found = True
-
-                            num1 = input("enter current number : ")
-                            num2 = input("enter new number : ")
-
-                            if len(num2) == 10 and num2.isdigit():
-
-                                if i["contact_number"] == num1:
-
-                                    i["contact_number"] = num2
-
-                                    with open(path1, "w") as file:
-                                        json.dump(data, file, indent=4)
-
-                                    print("save number successfully")
-
-                                else:
-                                    print("number not found")
-
-                            else:
-                                print("invalid number")
-
-                            break
-
-                    if not found:
-                        print("email verification failed!")
-                                                    
-
-                elif choice == 3:
-
-                    email = input("enter email for verification : ")
-                    found = False
-
-                    for i in data:
-
-                        if i["email"] == email:
-
-                            found = True
-
-                            email1 = input("enter current email : ")
-                            email2 = input("enter new email : ")
-
-                            if i["email"] == email1:
-
-                                if email2.count("@") == 1 and email2.endswith(".com") and " " not in email2:
-
-                                    duplicate = False
-
-                                    for j in data:
-                                        if j["email"].lower() == email2.lower():
-                                            duplicate = True
-                                            break
-
-                                    if not duplicate:
-
-                                        i["email"] = email2
+                                        i["name"] = name2
 
                                         with open(path1, "w") as file:
                                             json.dump(data, file, indent=4)
 
-                                        print("save email successfully")
+                                        print("save name successfully")
 
                                     else:
-                                        print("email already registered")
+                                        print("name not found")
+
+                                    
+                                else:
+                                    print("invalid name")
+                                break
+
+                        if not found:
+                            print("email verification failed!")
+                            
+                    elif choice == 2:
+
+                        email = input("enter email for verification : ")
+                        found = False
+
+                        for i in data:
+
+                            if i["email"] == email:
+
+                                found = True
+
+                                num1 = input("enter current number : ")
+                                num2 = input("enter new number : ")
+
+                                if len(num2) == 10 and num2.isdigit():
+
+                                    if i["contact_number"] == num1:
+
+                                        i["contact_number"] = num2
+
+                                        with open(path1, "w") as file:
+                                            json.dump(data, file, indent=4)
+
+                                        print("save number successfully")
+
+                                    else:
+                                        print("number not found")
 
                                 else:
-                                    print("invalid email")
+                                    print("invalid number")
 
-                            else:
-                                print("email not found")
+                                break
 
-                            break
+                        if not found:
+                            print("email verification failed!")
+                                                        
 
-                    if not found:
-                        print("email verification failed!")
-                elif choice == 4:
+                    elif choice == 3:
 
-                    email = input("enter email for verification : ")
-                    found = False
+                        email = input("enter email for verification : ")
+                        found = False
 
-                    for i in data:
+                        for i in data:
 
-                        if i["email"] == email:
+                            if i["email"] == email:
 
-                            found = True
+                                found = True
 
-                            password1 = getpass.getpass("enter current password : ")
-                            password2 = getpass.getpass("enter new password : ")
+                                email1 = input("enter current email : ")
+                                email2 = input("enter new email : ")
 
-                            if i["password"] == password1:
+                                if i["email"] == email1:
 
-                                if len(password2) >= 4 and password2.isalnum():
+                                    if email2.count("@") == 1 and email2.endswith(".com") and " " not in email2:
 
-                                    i["password"] = password2
+                                        duplicate = False
 
-                                    with open(path1, "w") as file:
-                                        json.dump(data, file, indent=4)
+                                        for j in data:
+                                            if j["email"].lower() == email2.lower():
+                                                duplicate = True
+                                                break
 
-                                    print("save password successfully")
+                                        if not duplicate:
+
+                                            i["email"] = email2
+
+                                            with open(path1, "w") as file:
+                                                json.dump(data, file, indent=4)
+
+                                            print("save email successfully")
+
+                                        else:
+                                            print("email already registered")
+
+                                    else:
+                                        print("invalid email")
 
                                 else:
-                                    print("invalid new password")
+                                    print("email not found")
 
-                            else:
-                                print("password not found")
+                                break
 
-                            break
+                        if not found:
+                            print("email verification failed!")
+                    elif choice == 4:
 
-                    if not found:
-                        print("email verification failed!")
-                                            
+                        email = input("enter email for verification : ")
+                        found = False
 
-                elif choice==5:
-                    print("---exit--") 
-                    break
+                        for i in data:
+
+                            if i["email"] == email:
+
+                                found = True
+
+                                password1 = getpass.getpass("enter current password : ")
+                                password2 = getpass.getpass("enter new password : ")
+
+                                if i["password"] == password1:
+
+                                    if len(password2) >= 4 and password2.isalnum():
+
+                                        i["password"] = password2
+
+                                        with open(path1, "w") as file:
+                                            json.dump(data, file, indent=4)
+
+                                        print("save password successfully")
+
+                                    else:
+                                        print("invalid new password")
+
+                                else:
+                                    print("password not found")
+
+                                break
+
+                        if not found:
+                            print("email verification failed!")
+                                                
+
+                    elif choice==5:
+                        print("---exit--") 
+                        break
 
 
-                                
-                else:
-                    print("invalid choice")
-            update_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
-            
-            print(update_time)
-            
-        
-            while True:
-                print("\n1 : update again")
-                print("2 : back to menu")
-
+                                    
+                    else:
+                        print("invalid choice")
+                update_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
                 
-                ch = input("enter choice : ")
+                print(update_time)
+                
+            
+                while True:
+                    print("\n1 : update again")
+                    print("2 : back to menu")
 
-                if not ch.isdigit():
-                    print("invalid choice! please enter number")
-                    continue
-
-                choice = int(ch)
-
-                if choice == 1:
-                    break
-                elif choice == 2:
-                    return
-                else:
-                    print("invalid choice")
                     
+                    ch = input("enter choice : ")
+
+                    if not ch.isdigit():
+                        print("invalid choice! please enter number")
+                        continue
+
+                    choice = int(ch)
+
+                    if choice == 1:
+                        break
+                    elif choice == 2:
+                        return
+                    else:
+                        print("invalid choice")
+                        
+        except Exception as e:
+            print("error : ",e)

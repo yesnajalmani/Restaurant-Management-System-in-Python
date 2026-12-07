@@ -305,9 +305,7 @@ class Update_menu:
                 else:
                     print("invalid choice")
                     continue
-        except Exception as e:
-            print("something went wrong : ", e)
-        try:
+        
                 while True:
                     print("\n1 : update again")
                     print("2 : back to menu")
