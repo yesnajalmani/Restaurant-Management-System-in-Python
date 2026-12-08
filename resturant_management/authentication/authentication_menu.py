@@ -1,11 +1,11 @@
-from admin.add import Add
-from admin.delete import Delete
-from admin.search import Search
-from admin.update import Update
+from resturant_management.authentication.stafff.add import Add
+from resturant_management.authentication.stafff.delete import Delete
+from resturant_management.authentication.stafff.search import Search
+from resturant_management.authentication.stafff.update import Update
 from login.login import Login
 from admin.admin import Admin
 from stafff.staff import Staff
-from admin.show import Show
+from resturant_management.authentication.stafff.show import Show
 
 
 

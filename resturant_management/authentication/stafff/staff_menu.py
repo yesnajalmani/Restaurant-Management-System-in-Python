@@ -1,8 +1,8 @@
-from resturant_management.authentication.admin.add import Add
-from resturant_management.authentication.admin.delete import Delete
-from resturant_management.authentication.admin.search import Search
-from resturant_management.authentication.admin.update import Update
-from resturant_management.authentication.admin.show import Show
+from resturant_management.authentication.stafff.add import Add
+from resturant_management.authentication.stafff.delete import Delete
+from resturant_management.authentication.stafff.search import Search
+from resturant_management.authentication.stafff.update import Update
+from resturant_management.authentication.stafff.show import Show
 from resturant_management.authentication.stafff.staff import Staff
 
 class Staff_Menu:

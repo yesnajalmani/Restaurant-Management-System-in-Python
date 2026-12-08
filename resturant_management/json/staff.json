@@ -1,7 +1,7 @@
 [
     {
         "SR.NO": 1,
-        "name": "afreen khan",
+        "name": "afreen",
         "uuid": 1580,
         "age": "19",
         "contact_number": "9876543210",
@@ -21,7 +21,7 @@
     {
         "SR.NO": 2,
         "uuid": 13071,
-        "name": "bhuri",
+        "name": "bhuri khan",
         "age": "19",
         "contact_number": "1234567890",
         "email": "bhuri@gmail.com",
@@ -60,5 +60,24 @@
         "experience": "5 years",
         "role": "staff member",
         "signup_time": "27-11-2026 11:47:11 AM"
+    },
+    {
+        "SR.NO": 5,
+        "uuid": 29233,
+        "name": "rafiya",
+        "age": "19",
+        "contact_number": "1234567890",
+        "email": "rafiya@gmail.com",
+        "password": "12345678",
+        "experience": "4 years",
+        "role": "staff member",
+        "signup_time": "07-12-2026 06:16:11 PM",
+        "address": "bhamipura dholpur",
+        "number": "9087654321",
+        "qualification": [
+            "bca",
+            "bsc"
+        ],
+        "add_time": "07-12-2026 06:20:46 PM"
     }
 ]

@@ -23,8 +23,8 @@ class Add_menu:
                     "non_veg_dishes": [],
                     "veg_dishes": [],
                     "roti_paratha": [],
-                    "deserts": [],
-                    "drinks": []
+                    "Deserts": [],
+                    "Drinks": []
                 }
 
         except Exception as e:
@@ -39,8 +39,8 @@ class Add_menu:
                 print("2. non_veg_dishes")
                 print("3. veg_dishes")
                 print("4. roti")
-                print("5. deserts")
-                print("6. drinks")
+                print("5. Deserts")
+                print("6. Drinks")
                 print("7. Exit")
 
                 choice = input("Enter category choice: ")
@@ -58,10 +58,10 @@ class Add_menu:
                     category = "roti_paratha"
 
                 elif choice == "5":
-                    category = "deserts"
+                    category = "Deserts"
 
                 elif choice == "6":
-                    category = "drinks"
+                    category = "Drinks"
 
                 elif choice == "7":
                     print("----======exit=======----")
@@ -148,7 +148,7 @@ class Add_menu:
 
                 
                 add_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
-                count = len(data[category])
+                count = len(data.get(category, []))
                 count += 1
                 
                 menu_item = {
@@ -167,25 +167,23 @@ class Add_menu:
                     json.dump(data, file, indent=4)
 
                 print("data save successfully")
-        except Exception as e:
-            print("something wents wrong : ",e)
-        try:
-            while True:
+       
+                while True:
 
-                print("\n1 : add again")
-                print("2 : back to menu")
+                    print("\n1 : add again")
+                    print("2 : back to menu")
 
-                choice = input("enter choice : ")
+                    choice = input("enter choice : ")
 
-                if choice == "1":
-                    break
+                    if choice == "1":
+                        break
 
-                elif choice == "2":
-                    print("Back to Menu")
-                    return
+                    elif choice == "2":
+                        print("Back to Menu")
+                        return
 
-                else:
-                    print("invalid choice")
+                    else:
+                        print("invalid choice")
         except Exception as e:
             print("error : ",e)
             

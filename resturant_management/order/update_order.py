@@ -12,218 +12,246 @@ menu_path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_man
 class Update_order:
 
     def update_order(self):
+        while True:
 
-        try:
-            with open(path1, "r") as file:
-                data = json.load(file)
+            try:
+                with open(path1, "r") as file:
+                    data = json.load(file)
 
-        except Exception as e:
-            print("Something went wrong:", e)
-            return
-        try:
+            except Exception as e:
+                print("Something went wrong:", e)
+                return
+            try:
 
-            while True:
+                while True:
+                    order_id = input("enter order id for verification : ")
+                    
+                    if not order_id.isdigit():
+                        print("invalid order id")
+                        continue
 
-                print("=================UPDATE MENU================")
-                print("1 : customer name")
-                print("2 : order status")
-                print("3 : food item name")
-                print("4 : quantity")
-                print("5 : remove food item")
-                print("6 : exit")
+                    found = False
 
-                ch = input("enter choice : ")
+                    for i in data:
 
-                if not ch.isdigit():
-                    print("invalid choice! please enter number")
-                    continue
+                        if int(i["order_id"]) == int(order_id):
+                            found = True
+                            break
 
-                choice = int(ch)
+                    if found:
+                        break
+                    print("order id verification failed!")
+                while True:
+                    print("\n=================UPDATE MENU================")
+                    print("1 : customer name")
+                    print("2 : order status")
+                    print("3 : food item name")
+                    print("4 : quantity")
+                    print("5 : remove food item")
+                    print("6 : exit")
 
-                if choice == 6:
-                    print("---exit--")
-                    break
+                    ch = input("enter choice : ")
 
-                if choice not in [1, 2, 3, 4, 5]:
-                    print("invalid choice")
-                    continue
+                    if not ch.isdigit():
+                        print("invalid choice! please enter number")
+                        continue
 
-                order_id = input("enter order id for verification : ")
+                    choice = int(ch)
 
-                if not order_id.isdigit():
-                    print("invalid order id")
-                    continue
-
-                found = False
-
-                for i in data:
-
-                    if int(i["order_id"]) == int(order_id):
-                        found = True
+                    if choice == 6:
+                        print("---exit--")
                         break
 
-                if not found:
-                    print("order id verification failed!")
-                    continue
-                if choice == 1:
-
-                    name1 = input("enter current customer name : ").strip()
-                    name2 = input("enter new customer name : ").strip()
-
-                    if i["customer_name"] == name1:
-
-                        if len(name2) >= 3 and name2.replace(" ", "").isalpha():
-
-                            i["customer_name"] = name2
-                            print("save customer name successfully")
-
-                        else:
-                            print("invalid customer name")
-
-                    else:
-                        print("customer name not found")
-                
-
-                elif choice == 2:
-
-                    print("1 : Pending")
-                    print("2 : Preparing")
-                    print("3 : Completed")
-
-                    status = input("enter new status : ")
-
-                    if status == "1":
-                        i["status"] = "Pending"
-
-                    elif status == "2":
-                        i["status"] = "Preparing"
-
-                    elif status == "3":
-                        i["status"] = "Completed"
-
-                    else:
-                        print("invalid status")
+                    if choice not in [1, 2, 3, 4, 5]:
+                        print("invalid choice")
                         continue
+                    if choice == 1:
+                        while True:
+                            name1 = input("enter current customer name : ").strip()
+                            if i["customer_name"].lower() == name1.lower():
+                                break   
+                            print("customer name not found! please enter again")
+                        while True:   
+                            name2 = input("enter new customer name : ").strip()
 
-                    print("save order status successfully")
+                            if len(name2) >= 3 and name2.replace(" ", "").isalpha():
 
-                elif choice == 3:
-
-                    item1 = input("enter current food item name : ").strip()
-                    item2 = input("enter new food item name : ").strip()
-
-                    try:
-
-                        with open(menu_path, "r") as file:
-                            menu_data = json.load(file)
-
-                    except Exception as e:
-                        print("Menu file error:", e)
-                        continue
-
-                    found_item = None
-
-                    for category in menu_data:
-
-                        for j in menu_data[category]:
-
-                            if j["item_name"].lower() == item2.lower():
-                                found_item = j
+                                i["customer_name"] = name2
+                                print("save customer name successfully")
                                 break
 
-                        if found_item:
-                            break
+                            else:
+                                print("invalid customer name")
+                
 
-                    if found_item is None:
-                        print("New food item not found in menu!")
-                        continue
+                    elif choice == 2:
+                        while True:
 
-                    item_found = False
+                            print("Current Status:", i["status"])
 
-                    for j in i["order_items"]:
+                            status1 = input("enter current order status : ").strip()
 
-                        if j["item_name"].lower() == item1.lower():
+                            if i["status"].lower() == status1.lower():
+                                break
 
-                            j["item_id"] = found_item["item_id"]
-                            j["item_name"] = found_item["item_name"]
+                            print("current status not found! please enter again")
 
-                            if j["food_size"] == "Half":
-                                j["price"] = found_item["item_half_price"]
+                        print("1 : Pending")
+                        print("2 : Preparing")
+                        print("3 : Completed")
+                        while True:
+                            status = input("enter new status : ")
+
+                            if status == "1":
+                                i["status"] = "Pending"
+                                break
+
+                            elif status == "2":
+                                i["status"] = "Preparing"
+                                break
+
+                            elif status == "3":
+                                i["status"] = "Completed"
+                                break
 
                             else:
-                                j["price"] = found_item["item_full_price"]
+                                print("invalid status! please enter again")
+                                
 
-                            j["item_total"] = j["price"] * j["quantity"]
+                        print("save order status successfully")
 
-                            item_found = True
-                            break
+                    elif choice == 3:
+                        try:
 
-                    if item_found:
+                            with open(menu_path, "r") as file:
+                                menu_data = json.load(file)
 
-                        i["total_amount"] = sum(item["item_total"]
-                            for item in i["order_items"])
+                        except Exception as e:
+                            print("Menu file error:", e)
+                            continue
+                        while True:
+                            item1 = input("enter current food item name : ").strip()
+                            item_found = False
+
+                            for j in i["order_items"]:
+
+                                if j["item_name"].lower() == item1.lower():
+                                    item_found = True
+                                    break
+
+                            if item_found:
+                                break
+
+                            print("food item not found! please enter again")
+
+                        while True:
+                            item2 = input("enter new food item name : ").strip()
+
+                            found_item = None
+
+                            for category in menu_data:
+
+                                for k in menu_data[category]:
+
+                                    if k["item_name"].lower() == item2.lower():
+                                        found_item = k
+                                        break
+
+                                if found_item:
+                                    break
+
+                            if found_item:
+                                break
+
+                            print("new food item not found in menu! please enter again")
+
+                        j["item_id"] = found_item["item_id"]
+                        j["item_name"] = found_item["item_name"]
+
+                        if j["food_size"] == "Half":
+                            j["price"] = found_item["item_half_price"]
+
+                        else:
+                            j["price"] = found_item["item_full_price"]
+
+                        j["item_total"] = j["price"] * j["quantity"]
+
+                        i["total_amount"] = sum(item["item_total"] for item in i["order_items"])
 
                         print("save food item successfully")
                         print("new total amount:", i["total_amount"])
+                    elif choice == 4:
+                        while True:
+                            item_name = input("enter food item name : ").strip()
 
-                    else:
-                        print("food item not found")
-                elif choice == 4:
+                            item_found = False
 
-                    item_name = input("enter food item name : ").strip()
+                            for j in i["order_items"]:
 
-                    item_found = False
-
-                    for j in i["order_items"]:
-
-                        if j["item_name"].lower() == item_name.lower():
-
-                            try:
-
-                                quantity1 = int(input("enter current quantity : "))
-                                quantity2 = int(input("enter new quantity : "))
-
-                                if quantity2 <= 0:
-                                    print("quantity must be greater than zero")
+                                if j["item_name"].lower() == item_name.lower():
+                                    item_found = True
                                     break
 
+                            if item_found:
+                                break
+
+                            print("food item not found! please enter again")
+
+                        try:
+                            while True:
+                                quantity1 = input("enter current quantity : ").strip()
+                                if not quantity1.isdigit() or int(quantity1) <= 0:
+                                    print("invalid quantity")
+                                    continue
+                                quantity1 = int(quantity1)
+
                                 if j["quantity"] == quantity1:
+                                    break
 
-                                    j["quantity"] = quantity2
+                                print("quantity not found! please enter again")
 
-                                    j["item_total"] = j["price"] * quantity2
+                            while True:
+                                quantity2 = input("enter new quantity : ").strip()
+                                if not quantity2.isdigit() or int(quantity2) <= 0:
+                                    print("quantity must be greater than zero")
+                                    continue
+                                quantity2 = int(quantity2)
+                                break
 
-                                    i["total_amount"] = sum(item["item_total"]
-                                        for item in i["order_items"])
 
-                                    print("save quantity successfully")
-                                    print("new total amount:", i["total_amount"])
+                            j["quantity"] = quantity2
 
-                                else:
-                                    print("quantity not found")
+                            j["item_total"] = j["price"] * j["quantity"]
 
-                            except ValueError:
-                                print("invalid quantity")
+                            i["total_amount"] = sum(item["item_total"]for item in i["order_items"])
 
-                            item_found = True
-                            break
+                            print("save quantity successfully")
+                            print("new total amount:", i["total_amount"])
 
-                    if not item_found:
-                        print("food item not found")
+                        except Exception as e:
+                            print("quantity error:", e)
+                            continue
+                    elif choice == 5:
 
-                elif choice == 5:
+                        if len(i["order_items"]) <= 1:
+                            print("Order must contain at least one food item!")
+                            continue
+                        while True:
+                            item_name = input("enter food item name : ").strip()
 
-                    if len(i["order_items"]) <= 1:
-                        print("Order must contain at least one food item!")
-                        continue
+                            item_found = False
 
-                    item_name = input("enter food item name : ").strip()
+                            for j in i["order_items"]:
 
-                    item_found = False
+                                if j["item_name"].lower() == item_name.lower():
+                                    item_found = True
+                                    break
 
-                    for j in i["order_items"]:
+                            if item_found:
+                                break
 
-                        if j["item_name"].lower() == item_name.lower():
+                            print("food item not found! please enter again")
+
 
                             i["order_items"].remove(j)
 
@@ -233,48 +261,42 @@ class Update_order:
                             print("food item removed successfully")
                             print("new total amount:", i["total_amount"])
 
-                            item_found = True
-                            break
+                    if choice in [1, 2, 3, 4, 5 ]:
 
-                    if not item_found:
-                        print("food item not found")
+                        with open(path1, "w") as file:
+                            json.dump(data, file, indent=4)
 
-                if choice in [1, 2, 3, 4, 5 ]:
+                        update_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
 
-                    with open(path1, "w") as file:
-                        json.dump(data, file, indent=4)
+                        print("Update Time:", update_time)
+            except Exception as e:
+                print("something wents wrong : ",e) 
+            try:
 
-                    update_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
+                while True:
 
-                    print("Update Time:", update_time)
-        except Exception as e:
-            print("something wents wrong : ",e)
-        try:
+                    print("\n1 : update again")
+                    print("2 : back to menu")
 
-            while True:
+                    ch = input("enter choice : ")
 
-                print("\n1 : update again")
-                print("2 : back to menu")
+                    if not ch.isdigit():
+                        print("invalid choice! please enter number")
+                        continue
 
-                ch = input("enter choice : ")
+                    choice = int(ch)
 
-                if not ch.isdigit():
-                    print("invalid choice! please enter number")
-                    continue
+                    if choice == 1:
+                        break
 
-                choice = int(ch)
+                    elif choice == 2:
+                        return
 
-                if choice == 1:
-                    break
-
-                elif choice == 2:
-                    return
-
-                else:
-                    print("invalid choice")
-        except Exception as e:
-            print("error : ",e)
+                    else:
+                        print("invalid choice")
+            except Exception as e:
+                print("error : ",e)
 
 
-# ob = Update_order()
-# ob.update_order()
+ob = Update_order()
+ob.update_order()

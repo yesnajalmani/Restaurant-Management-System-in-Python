@@ -43,8 +43,8 @@ class Update_menu:
                     print("2 : non_veg_dishes")
                     print("3 : veg_dishes")
                     print("4 : roti_paratha")
-                    print("5 : deserts")
-                    print("6 : drinks")
+                    print("5 : Deserts")
+                    print("6 : Drinks")
                     print("7 : Exit")
 
                     cat = input("enter category : ")
@@ -58,9 +58,9 @@ class Update_menu:
                     elif cat == "4":
                         category = "roti_paratha"
                     elif cat == "5":
-                        category = "deserts"
+                        category = "Deserts"
                     elif cat == "6":
-                        category = "drinks"
+                        category = "Drinks"
                     elif cat == "7":
                         print("=====exit=====")
                         break
@@ -81,15 +81,6 @@ class Update_menu:
 
                                 found = True
                                 item = i
-
-                                print("\n======= ITEM DETAILS =======")
-                                print("S.No:", i["s.no"])
-                                print("Item ID:", i["item_id"])
-                                print("Item Name:", i["item_name"])
-                                print("Half Price:", i["item_half_price"])
-                                print("Full Price:", i["item_full_price"])
-                                print("Category:", i["category"])
-                                print("Add Time:", i["add_time"])
 
                                 if choice == 1:
 
@@ -213,8 +204,8 @@ class Update_menu:
                                             print("2 : non_veg_dishes")
                                             print("3 : veg_dishes")
                                             print("4 : roti_paratha")
-                                            print("5 : deserts")
-                                            print("6 : drinks")
+                                            print("5 : Deserts")
+                                            print("6 : Drinks")
 
                                             num2 = input("enter new category number : ")
 
@@ -227,9 +218,9 @@ class Update_menu:
                                             elif num2 == "4":
                                                 new_category = "roti_paratha"
                                             elif num2 == "5":
-                                                new_category = "deserts"
+                                                new_category = "Deserts"
                                             elif num2 == "6":
-                                                new_category = "drinks"
+                                                new_category = "Drinks"
                                             else:
                                                 print("please enter valid category")
                                                 continue
@@ -287,16 +278,6 @@ class Update_menu:
 
                         with open(path1, "w") as file:
                             json.dump(data, file, indent=4)
-
-                        print("\n======= UPDATED ITEM DETAILS =======")
-                        print("S.No:", item["s.no"])
-                        print("Item ID:", item["item_id"])
-                        print("Item Name:", item["item_name"])
-                        print("Half Price:", item["item_half_price"])
-                        print("Full Price:", item["item_full_price"])
-                        print("Category:", item["category"])
-                        print("Add Time:", item["add_time"])
-                        print("Update Time:", item["update_time"])
 
                 elif choice == 7:
                     print("---exit---")

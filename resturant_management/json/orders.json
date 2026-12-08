@@ -351,19 +351,55 @@
     {
         "sr_no": 11,
         "order_id": 2594,
-        "customer_name": "rafiya",
+        "customer_name": "rafiya khan",
         "order_items": [
             {
                 "item_id": 57914,
                 "item_name": "dryfruiticecream",
                 "food_size": "Full",
                 "price": 150,
-                "quantity": 2,
-                "item_total": 300
+                "quantity": 4,
+                "item_total": 600
             }
         ],
-        "total_amount": 300,
+        "total_amount": 600,
         "order_time": "07-12-2026 06:54:12 PM",
+        "status": "Completed"
+    },
+    {
+        "sr_no": 12,
+        "order_id": 18101,
+        "customer_name": "abc",
+        "order_items": [
+            {
+                "item_id": 57367,
+                "item_name": "poha",
+                "food_size": "Full",
+                "price": 50,
+                "quantity": 1,
+                "item_total": 50
+            }
+        ],
+        "total_amount": 50,
+        "order_time": "08-12-2026 12:01:35 PM",
+        "status": "Pending"
+    },
+    {
+        "sr_no": 13,
+        "order_id": 51397,
+        "customer_name": "abc",
+        "order_items": [
+            {
+                "item_id": 57367,
+                "item_name": "poha",
+                "food_size": "Full",
+                "price": 50,
+                "quantity": 2,
+                "item_total": 100
+            }
+        ],
+        "total_amount": 100,
+        "order_time": "08-12-2026 12:16:16 PM",
         "status": "Pending"
     }
 ]

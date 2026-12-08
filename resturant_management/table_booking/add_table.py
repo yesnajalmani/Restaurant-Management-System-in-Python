@@ -118,7 +118,6 @@ class Table_booking:
 
                 else:
                     while True:
-
                         booking_date = input("enter booking date (DD-MM-YYYY) : ")
 
                         try:

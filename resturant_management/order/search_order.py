@@ -19,9 +19,10 @@ class Search_order:
         try:
             while True:
 
-                print("=========: search order :=========")
-
-                order_id = input("enter order id : ")
+                print("\n" + "=" * 100)
+                print(" " * 35 + "💫 SEARCH ORDER 💫")
+                print("=" * 100)
+                order_id = input("enter order id : ").strip()
                 if not order_id.isdigit():
                     print("invalid order id")
                     continue
@@ -32,58 +33,68 @@ class Search_order:
 
                     if int(i["order_id"]) == int(order_id):
 
-                        print("\n========== ORDER DETAILS ==========")
-                        print("Sr. No:", i["sr_no"])
-                        print("Order ID:", i["order_id"])
-                        print("Customer Name:", i["customer_name"])
-                        
-                        print("\n========== ORDER ITEMS ==========")
+                        print("\n" + "=" * 140)
+                        print(" " * 60 + "💫 ORDER DETAILS 💫")
+                        print("=" * 140)
+
+                        print(f"{'Sr.No':<10}"
+                              f"{'Order ID':<15}"
+                              f"{'Customer Name':<25}"
+                              f"{'Order Time':<30}"
+                              f"{'Total Amount':<20}"
+                              f"{'Order Status':<20}")
+
+                        print("-" * 140)
+
+                        print(f"{i['sr_no']:<10}"
+                              f"{i['order_id']:<15}"
+                              f"{i['customer_name']:<25}"
+                              f"{i['order_time']:<30}"
+                              f"{i['total_amount']:<20}"
+                              f"{i['status']:<20}")
+                        print("=" * 140)
+
+                        print(f"{'Item Name':<25}"
+                              f"{'Food Size':<15}"
+                              f"{'Price':<15}"
+                              f"{'Quantity':<15}")
+
+                        print("-" * 140)
 
                         for item in i["order_items"]:
 
-                            print("Item Name:", item["item_name"])
-                            print("Food Size:", item["food_size"])
-                            print("Price:", item["price"])
-                            print("Quantity:", item["quantity"])
-                            print("Item Total:", item["item_total"])
-                            print("--------------------------")
-
-                        print("Total Amount:", i["total_amount"])
-                        print("Order Time:", i["order_time"])
-                        print("Order Status:", i["status"])
+                            print(f"{item['item_name']:<25}"
+                                  f"{item['food_size']:<15}"
+                                  f"{item['price']:<15}"
+                                  f"{item['quantity']:<15}")
 
                         found = True
                         break
 
                 if not found:
                     print("------order not found-----")
-        except Exception as e:
-            print("something wents wrong : ",e)
-        try:
-            while True:
-                print("\n1 : search again")
-                print("2 : back to menu")
+                while True:
+                    print("\n1 : search again")
+                    print("2 : back to menu")
 
-                ch = input("enter choice : ")
+                    ch = input("enter choice : ")
 
-                if not ch.isdigit():
-                    print("invalid choice! please enter number")
-                    continue
+                    if not ch.isdigit():
+                        print("invalid choice! please enter number")
+                        continue
 
-                choice = int(ch)
+                    choice = int(ch)
 
-                if choice == 1:
-                    break
+                    if choice == 1:
+                        break
 
-                elif choice == 2:
-                    return
+                    elif choice == 2:
+                        return
 
-                else:
-                    print("invalid choice")
+                    else:
+                        print("invalid choice")
         except Exception as e:
             print("error : ",e)     
-
-
 
 # ob = Search_order()
 # ob.search_order()

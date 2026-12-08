@@ -16,21 +16,49 @@ class Delete_menu:
 
                 with open(path1, "r") as file:
                     data = json.load(file)
+                print("\n========== DELETE MENU ==========")
+                print("1 : item_id")
+                print("2 : item_name")
+                print("3 : exit")
 
-                item_id = input("enter item id : ")
+                ch = input("enter choice : ")
 
-                if not item_id.isdigit():
-                    print("invalid item id")
+                if not ch.isdigit():
+                    print("invalid choice")
                     continue
 
-                item_id = int(item_id)
+                choice = int(ch)
+
+                if choice == 1:
+                    search = input("enter item id : ")
+
+                    if not search.isdigit():
+                        print("invalid item id")
+                        continue
+
+                elif choice == 2:
+                    search = input("enter item name : ").strip()
+
+                    if not search:
+                        print("item name cannot be empty")
+                        continue
+
+                elif choice == 3:
+                    print("exit")
+                    return
+
+                else:
+                    print("invalid choice")
+                    continue
+
                 found = False
 
                 for category in data:
 
                     for i in data[category]:
 
-                        if int(i["item_id"]) == item_id:
+                        if choice == 1 and int(i["item_id"]) == int(search) or choice == 2 and i["item_name"].lower() == search.lower():
+
 
                             print("\nitem details : ", i)
 
@@ -69,9 +97,7 @@ class Delete_menu:
 
                 if not found:
                     print("data not found")
-        except Exception as e:
-            print("Something went wrong : ", e)
-        try:
+       
                 while True:
 
                     print("\n1 : delete again")
