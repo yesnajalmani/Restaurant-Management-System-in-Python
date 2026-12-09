@@ -19,7 +19,7 @@ class Order_menu:
 
                 if role == "admin":
 
-                    print("1 : Add Customer Order")
+                    print("1 : Take Customer Order")
                     print("2 : Search Customer Order")
                     print("3 : Update Customer Order")
                     print("4 : Delete Customer Order")
@@ -28,7 +28,7 @@ class Order_menu:
 
                 elif role == "staff member":
 
-                    print("1 : Add Customer Order")
+                    print("1 : Take Customer Order")
                     print("2 : Search Customer Order")
                     print("3 : Show All Orders")
                     print("4 : Logout")

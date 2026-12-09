@@ -9,23 +9,33 @@ path1 = os.path.join(path)
 class Delete_order:
 
     def delete_order(self):
-        try:
+        while True:
+            try:
 
-            with open(path1, "r") as file:
-                data = json.load(file)
+                with open(path1, "r") as file:
+                    data = json.load(file)
+                while True:
+                    order_id = input("enter order id : ")
+                    if not order_id.isdigit():
+                        print("invalid order id! please enter again")
+                        continue
 
-            order_id = input("enter order id : ")
 
-            found = False
+                    found = False
 
-            for i in data:
+                    for i in data:
 
-                if int(i["order_id"]) == int(order_id):
-                    data.remove(i)
-                    found = True
-                    break
+                        if int(i["order_id"]) == int(order_id):
+                            data.remove(i)
+                            found = True
+                            break
 
-            if found:
+                    if found:
+                        break
+                    else:
+                        print("order not found! please enter again")
+                for index, item in enumerate(data, start=1):
+                    item["sr_no"] = index
 
                 with open(path1, 'w') as file:
                     json.dump(data, file, indent=4)
@@ -33,38 +43,35 @@ class Delete_order:
                 print("delete order successfully")
 
                 delete_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
-                print(delete_time)
+                print(delete_time)   
+            except Exception as e :
+                print("something wents wrong : ",e)
+            try:
 
-            else:
-                print("order not found")
-        except Exception as e :
-            print("something wents wrong : ",e)
-        try:
+                while True:
 
-            while True:
+                    print("\n1 : delete again")
+                    print("2 : back to menu")
 
-                print("\n1 : delete again")
-                print("2 : back to menu")
+                    ch = input("enter choice : ")
 
-                ch = input("enter choice : ")
+                    if not ch.isdigit():
+                        print("invalid choice! please enter number")
+                        continue
 
-                if not ch.isdigit():
-                    print("invalid choice! please enter number")
-                    continue
+                    choice = int(ch)
 
-                choice = int(ch)
+                    if choice == 1:
+                        break
 
-                if choice == 1:
-                    break
+                    elif choice == 2:
+                        return
 
-                elif choice == 2:
-                    return
-
-                else:
-                    print("invalid choice")
-        except Exception as e:
-            print("error : ",e)
+                    else:
+                        print("invalid choice")
+            except Exception as e:
+                print("error : ",e)
 
 
-# ob = Delete_order()
-# ob.delete_order()
+ob = Delete_order()
+ob.delete_order()

@@ -1,5 +1,5 @@
 from resturant_management.table_booking.add_table import Table_booking
-from resturant_management.table_booking.delete_table import Delete_customer
+from resturant_management.table_booking.delete_table import Delete_Table
 from resturant_management.table_booking.search_table import Search_table
 from resturant_management.table_booking.update_table import Update_table
 from resturant_management.table_booking.show_table import Show_table
@@ -51,8 +51,8 @@ class Table_menu:
                     ob.update_table()
 
                 elif choice == 4:
-                    ob = Delete_customer()
-                    ob.delete_customer()
+                    ob = Delete_Table()
+                    ob.delete_table()
 
                 elif choice == 5:
                     ob = Show_table()

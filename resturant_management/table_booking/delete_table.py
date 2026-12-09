@@ -3,8 +3,8 @@ import datetime
 import os
 path = r"C:\Users\hp\OneDrive\Pictures\Desktop\project python\resturant_management\json\table_booking.json"
 path1 = os.path.join(path)
-class Delete_customer:
-    def delete_customer(self):
+class Delete_Table:
+    def delete_table(self):
         try:
             while True:
                 
@@ -88,31 +88,29 @@ class Delete_customer:
 
                 if not found:
                     print("data not found")
-        except Exception as e:
-                    print("Something went wrong : ", e)
-        try:
-            while True:
+        
+                while True:
 
-                print("\n1 : delete again")
-                print("2 : back to menu")
+                    print("\n1 : delete again")
+                    print("2 : back to menu")
 
-                ch = input("enter choice : ")
+                    ch = input("enter choice : ")
 
-                if not ch.isdigit():
-                    print("invalid choice! please enter number")
-                    continue
+                    if not ch.isdigit():
+                        print("invalid choice! please enter number")
+                        continue
 
-                choice = int(ch)
+                    choice = int(ch)
 
-                if choice == 1:
-                    break
-                elif choice == 2:
-                    return
+                    if choice == 1:
+                        break
+                    elif choice == 2:
+                        return
 
-                else:
-                    print("invalid choice")
+                    else:
+                        print("invalid choice")
 
         except Exception as e:
             print("error : ",e)
-# ob = Delete_customer()
-# ob.delete_customer()
+ob = Delete_Table()
+ob.delete_table()

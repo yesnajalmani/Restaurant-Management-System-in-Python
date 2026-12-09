@@ -18,11 +18,10 @@ class Show_menu:
                 print("\n========== 💫 FOOD CATEGORIES 💫 ==========")
 
                 categories = list(data.keys())
-
-                for index, category in enumerate(categories, start=1):
+                print("1 : Show All Menu")
+                for index, category in enumerate(categories, start=2):
                     print(f"{index} : {category}")
 
-                print(f"{len(categories)+1} : Show All Menu")
                 print(f"{len(categories)+2} : Exit")
 
                 ch = input("\nEnter category choice : ")
@@ -32,10 +31,30 @@ class Show_menu:
                     continue
 
                 choice = int(ch)
+                if choice == 1:
 
-                if 1 <= choice <= len(categories):
+                    for category in categories:
 
-                    category = categories[choice-1]
+                        print("\n" + "=" * 100)
+                        print(f"                    💫 {category.upper()} 💫")
+                        print("=" * 100)
+
+                        print(f"{'s.no':<10}{'Item ID':<20}{'Item Name':<30}{'Half Price':<20}{'Full Price':<20}")
+
+                        print("-" * 100)
+
+                        if data[category]:
+
+                            for i in data[category]:
+
+                                print(f"{i['s.no']:<10}{i['item_id']:<20}{i['item_name']:<30}{i['item_half_price']:<20}{i['item_full_price']:<20}")
+
+                        else:
+                            print("No food items available in this category")
+
+                elif 2 <= choice <= len(categories)+1:
+
+                    category = categories[choice-2]
 
                     print("\n" + "=" * 100)
                     print(f"                                       💫 {category.upper()} 💫                                                           ")
@@ -54,29 +73,7 @@ class Show_menu:
                     else:
                         print("No food items available in this category")
 
-                elif choice == len(categories)+1:
-
-                    for category in categories:
-
-                        print("\n" + "=" * 100)
-                        print(f"                                   💫 {category.upper()} 💫                                ")
-                        print("=" * 100)
-
-                        print(f"{'s.no':<10}{'Item ID':<20}{'Item Name':<30}{'Half Price':<20}{'Full Price':<20}")
-
-                        print("-" * 100)
-
-                        if data[category]:
-
-                            for i in data[category]:
-
-                                print(f"{i['s.no']:<10}{i['item_id']:<20}{i['item_name']:<30}{i['item_half_price']:<20}{i['item_full_price']:<20}")
-
-                        else:
-                            print("No food items available in this category")
-
                 elif choice == len(categories)+2:
-
                     print("Exit Show Menu")
                     break
 

@@ -298,5 +298,5 @@ class Update_order:
                 print("error : ",e)
 
 
-ob = Update_order()
-ob.update_order()
+# ob = Update_order()
+# ob.update_order()
