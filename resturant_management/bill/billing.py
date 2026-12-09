@@ -19,7 +19,7 @@ class Bill_menu:
 
             if role == "admin":
 
-                print("1 : Add Customer Bill")
+                print("1 : Generate Customer Bill")
                 print("2 : Search Customer Bill")
                 print("3 : Update Customer Bill")
                 print("4 : Delete Customer Bill")
@@ -28,7 +28,7 @@ class Bill_menu:
 
             elif role == "staff member":
 
-                print("1 : Add Customer Bill")
+                print("1 : Generate Customer Bill")
                 print("2 : Search Customer Bill")
                 print("3 : Logout")
 

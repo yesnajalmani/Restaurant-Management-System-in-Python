@@ -83,7 +83,7 @@ class Order_menu:
 
                     elif choice == 3:
                         ob = Show_order()
-                        ob.show_order(email,role)
+                        ob.show_order()
 
                     elif choice == 4:
                         print("staff logout")
