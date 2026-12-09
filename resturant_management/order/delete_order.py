@@ -73,5 +73,5 @@ class Delete_order:
                 print("error : ",e)
 
 
-ob = Delete_order()
-ob.delete_order()
+# ob = Delete_order()
+# ob.delete_order()

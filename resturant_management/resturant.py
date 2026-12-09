@@ -22,8 +22,7 @@ class Menu_management:
                 print("================================")
                 print("1. Admin Sign In")
                 print("2. Staff Sign In")
-                print("3. Staff Registration")
-                print("4. Exit")
+                print("3. Exit")
 
 
                 choice = input("Enter your choice: ")
@@ -65,13 +64,6 @@ class Menu_management:
                         self.dashboard(email, role)
 
                 elif choice == 3:
-
-                    print("\n========== STAFF REGISTRATION ==========")
-
-                    obj = Staff()
-                    obj.staff()
-
-                elif choice == 4:
 
                     print("Thank you for using Restaurant Management System!")
                     break

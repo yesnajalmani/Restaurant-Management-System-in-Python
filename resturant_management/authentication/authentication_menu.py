@@ -15,7 +15,7 @@ class Menu:
             while True:
                 print("===========:", role, "menu :============")
                 if role=="admin":
-                    print("1 : add new staff member")
+                    print("1 : Staff Registration")
                     print("2 : add staff extra details")
                     print("3 : search")
                     print("4 : update")

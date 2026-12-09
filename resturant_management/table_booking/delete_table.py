@@ -112,5 +112,5 @@ class Delete_Table:
 
         except Exception as e:
             print("error : ",e)
-ob = Delete_Table()
-ob.delete_table()
+# ob = Delete_Table()
+# ob.delete_table()

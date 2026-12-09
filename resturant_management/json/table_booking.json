@@ -108,13 +108,14 @@
         {
             "s.no": 1,
             "booking_id": 60774,
-            "table_number": 1,
+            "table_number": null,
             "table_category": "large_table",
-            "members": 10,
+            "members": 8,
             "booking_date": "28-11-2026",
             "booking_time": "12:00 PM",
-            "booking_status": "confirmed",
-            "add_time": "27-11-2026 10:12:27 PM"
+            "booking_status": "cancelled",
+            "add_time": "27-11-2026 10:12:27 PM",
+            "update_time": "09-12-2026 05:03:27 PM"
         }
     ],
     "waiting_list": []
