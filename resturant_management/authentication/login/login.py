@@ -29,7 +29,7 @@ class Login:
                                     return i
                                 else:
                                     print("Invalid admin password")
-                                    return None
+                                    continue
                     print("Invalid admin email")
             else:
                 print("Admin file not found")
@@ -58,7 +58,7 @@ class Login:
                                     return i
                                 else:
                                     print("Invalid staff password")
-                                    return None            
+                                    continue            
                     print("Invalid staff email")
             else:
                 print("Staff file not found")
