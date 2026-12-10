@@ -29,7 +29,7 @@ class Staff_Menu:
                         if choice==1:
                             ob=Staff()
                             ob.staff()
-                        if choice==2:
+                        elif choice==2:
                             ob=Add()
                             ob.add()
                         elif choice==3:

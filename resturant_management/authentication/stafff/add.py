@@ -74,21 +74,22 @@ class Add:
                     with open(path1,"w") as file:
                         json.dump(data,file,indent=4)
                     print("\nData save successfully!")
-                    break
-            while True:
-                print("\n1 : add again")
-                print("2 : back to menu")
+                    
+                while True:
+                    print("\n1 : add again")
+                    print("2 : back to menu")
 
-                choice = input("enter choice : ")
+                    choice = input("enter choice : ")
 
-                if choice == "1":
-                    break
+                    if choice == "1":
+                        break
 
-                elif choice == "2":
-                    print("Back to Menu")
-                    return
-                else:
-                    print("invalid choice")
+                    elif choice == "2":
+                        print("Back to Menu")
+                        return
+
+                    else:
+                        print("invalid choice")
         except Exception as e:
             print("Something went wrong:", e)
 

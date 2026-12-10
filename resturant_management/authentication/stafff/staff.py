@@ -115,7 +115,7 @@ class Staff():
 
 
                     
-            self.signup_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M:%S %p")
+            self.signup_time = datetime.datetime.now().strftime("%d-%m-%Y %I:%M")
             now = datetime.datetime.now()
             print(now)
             
